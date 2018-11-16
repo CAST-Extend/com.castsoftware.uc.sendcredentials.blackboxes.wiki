@@ -104,6 +104,8 @@ none
 *  Define 12 target methods for SendCredential, for 3 DBCP libraries + 1 SSH2 implementation
 
 ## Version 2.1.1 Release Notes
-* Some future enhancement
+* Bug fix : changed all [cast#lib]Network.sendcredential to [cast#lib]Network.sendCredential
 
+## Version 2.2.0 Release Notes
+* Some future release based on feedback and new needs.
 
