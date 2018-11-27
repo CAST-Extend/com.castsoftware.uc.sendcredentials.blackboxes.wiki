@@ -82,8 +82,23 @@ Follow the process described in [Dataflow SME kit](https://extend.castsoftware.c
 As for any analysis, the following checks must be performed in order to ensure correct results:       
 * Check the logs described below:     
 **SecurityAnalyzer.log**     
-1) Check that the custom blackbox named **XXXXXXX** has been loaded correctly             
-TOBE inserted after first  test.      
+1) Check that the custom blackbox named **`sendCredentials_addon_2.1.0`** has been loaded correctly as follow:              
+
+2018-11-27 23:27:46,500 INFO  CastIL.Application AddBlackbox Adding blackbox C:\ProgramData\CAST\CAST\Extensions\com.castsoftware.uc.sendcredentials.blackboxes.2.1.1\configuration\blackboxes\sendcredentials.blackbox.xml
+2018-11-27 23:27:46,505 INFO  CastIL.Blackboxes.BlackBoxHelper **Validate Validating sendCredentials_addon_2.1.0**
+2018-11-27 23:27:46,506 WARN  CastIL.Blackboxes.BlackboxTranslator InstallMethod A method overrides that existing method: [cast#lib]Network.sendCredential([cast#lib]!!0)
+2018-11-27 23:27:46,507 WARN  CastIL.Blackboxes.BlackboxTranslator InstallMethod A method overrides that existing method: [cast#lib]Network.sendCredential([cast#lib]!!0)
+2018-11-27 23:27:46,507 WARN  CastIL.Blackboxes.BlackboxTranslator InstallMethod A method overrides that existing method: [cast#lib]Network.sendCredential([cast#lib]!!0)
+2018-11-27 23:27:46,507 WARN  CastIL.Blackboxes.BlackboxTranslator InstallMethod A method overrides that existing method: [cast#lib]Network.sendCredential([cast#lib]!!0)
+2018-11-27 23:27:46,507 WARN  CastIL.Blackboxes.BlackboxTranslator InstallMethod A method overrides that existing method: [cast#lib]Network.sendCredential([cast#lib]!!0)
+2018-11-27 23:27:46,507 WARN  CastIL.Blackboxes.BlackboxTranslator InstallMethod A method overrides that existing method: [cast#lib]Network.sendCredential([cast#lib]!!0)
+2018-11-27 23:27:46,507 WARN  CastIL.Blackboxes.BlackboxTranslator InstallMethod A method overrides that existing method: [cast#lib]Network.sendCredential([cast#lib]!!0)
+2018-11-27 23:27:46,507 WARN  CastIL.Blackboxes.BlackboxTranslator InstallMethod A method overrides that existing method: [cast#lib]Network.sendCredential([cast#lib]!!0)
+2018-11-27 23:27:46,508 WARN  CastIL.Blackboxes.BlackboxTranslator InstallMethod A method overrides that existing method: [cast#lib]Network.sendCredential([cast#lib]!!0)
+2018-11-27 23:27:46,508 WARN  CastIL.Blackboxes.BlackboxTranslator InstallMethod A method overrides that existing method: [cast#lib]Network.sendCredential([cast#lib]!!0)
+2018-11-27 23:27:46,508 WARN  CastIL.Blackboxes.BlackboxTranslator InstallMethod A method overrides that existing method: [cast#lib]Network.sendCredential([cast#lib]!!0)
+2018-11-27 23:27:46,508 WARN  CastIL.Blackboxes.BlackboxTranslator InstallMethod A method overrides that existing method: [cast#lib]Network.sendCredential([cast#lib]!!0)
+2018-11-27 23:27:46,508 WARN  CastIL.Blackboxes.BlackboxTranslator InstallMethod A method overrides that existing method: [cast#lib]Network.sendCredential([cast#lib]!!0)   
 ...    
 
 
