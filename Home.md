@@ -19,13 +19,18 @@ The extension is published under GNU LGPL v3 open source license
 
 <a name="introduction"></a>
 # Introduction 
-This extension provides a blackbox file defining additional sendCredential methods as target for CWE-798.
-This extension also serve as a sample for plugin.nuspec, folder structure, blackbox.xml file, for other custom blackbox extensions.
+This extension provides a blackbox file defining additional sendCredential methods as target for **CWE-798: Use of hard-coded credentials**.
 
 <a name="situation"></a>
 # In what situation should you install this extension?
-When your JEE application uses some unsupported DBCP library, and you want to enable User input check Data flow analyzer.    
-List of supported libraries for the last release :    
+When your JEE application uses some unsupported DBCP, JDBC or other libraries having sendCredendial methods, and you want to enable User input check Data flow analyzer for the rules **CWE-798: Use of hard-coded credentials**.
+
+How can one notice such a configuration is required ?
+When a sendCredential method is listed in the SecurityAnalyzer.log after the message :    
+2018-11-17 11:14:52,870 WARN  SecurityAnalyzer.BlackboxDynamic BlackboxInputsAndTargets **Method without implementation:**    
+sendCredential methods usually are named setUser, setUsername, setPaword, getConnection, ...    
+
+List of supported libraries and classes (partial support) for the last release :    
 
 | Library name             | package                  | class | promoted in AIP since V. |
 | -------------------------|:------------------------ |:----- | :-------------------------------------------- |
@@ -35,6 +40,8 @@ List of supported libraries for the last release :
 | Apache Commons DBCP      | org.apache.commons.dbcp2 | BasicDataSource              | not yet |
 | Apache Commons DBCP      | org.apache.commons.dbcp2 | PoolingDataSource            | not yet |
 | PostgreSQL JDBC Driver   | org.postgresql.ds.common | BaseDataSource               | not yet |
+
+
 
 <a name="AIPcompatibility"></a>
 # CAST AIP versions compatibility
