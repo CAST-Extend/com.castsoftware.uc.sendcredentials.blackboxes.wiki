@@ -28,13 +28,13 @@ When your JEE application uses some unsupported DBCP, JDBC or other libraries ha
 How can one notice such a configuration is required ?
 When a sendCredential method is listed in the SecurityAnalyzer.log after the message :    
 2018-11-17 11:14:52,870 WARN  SecurityAnalyzer.BlackboxDynamic BlackboxInputsAndTargets **Method without implementation:**    
-sendCredential methods usually are named setUser, setUsername, setPaword, getConnection, ...    
+sendCredential methods usually are named setUser, setUsername, setPassword, getConnection, ...    
 
 List of supported libraries and classes (partial support) for the last release :    
 
-| Library name             | package                  | class | promoted in AIP since V. |
-| -------------------------|:------------------------ |:----- | :-------------------------------------------- |
-| c3p0                     |com.mchange.v2.c3p0      | ComboPooledDataSource         | not yet |
+| Library name             | package                  | class                        | promoted in AIP since V. |
+| -------------------------|:------------------------ |:-----------------------------| :----------------------- |
+| c3p0                     | com.mchange.v2.c3p0      | ComboPooledDataSource        | not yet |
 | c3p0                     | com.mchange.v2.c3p0      | AbstractComboPooledDataSource| not yet |
 | Jsch                     | com.jcraft.jsch          | Session                      | not yet |
 | Apache Commons DBCP      | org.apache.commons.dbcp2 | BasicDataSource              | not yet |
@@ -88,7 +88,7 @@ TOBE inserted after first  test.
 
 
 2) Check that the search **Process flaw 18 of 20 : Hard-coded Credentials** has couple of entrypoints (the number of calls to DBCP lib target methods (setUser, setPassword, getConnection). This is the number of flaw searches.     
-Tested= 0 entrypoints, Found= 0 flaws     would be the sign that either the application does not use any DBCP lib directly, or that the blackbox did not apply correctly.
+**`Tested= 0 entrypoints, Found= 0 flaws`**     would be the sign that either the application does not use any DBCP lib directly, or that the blackbox did not apply correctly.
 
 
 <a name="expect"></a>
