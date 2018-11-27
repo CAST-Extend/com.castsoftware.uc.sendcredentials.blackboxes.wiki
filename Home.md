@@ -27,8 +27,8 @@ When your JEE application uses some unsupported DBCP, JDBC or other libraries ha
 
 How can one notice such a configuration is required ?
 When a sendCredential method is listed in the SecurityAnalyzer.log after the message :    
-**`2018-11-17 11:14:52,870 WARN  SecurityAnalyzer.BlackboxDynamic BlackboxInputsAndTargets **Method without implementation:`**    
-Please note that sendCredential methods usually are named: setUser, setUsername, setPassword, getConnection, ...    
+**`2018-11-17 11:14:52,870 WARN  SecurityAnalyzer.BlackboxDynamic BlackboxInputsAndTargets Method without implementation:`**    
+Please note that sendCredential methods usually are named: `setUser`, `setUsername`, `setPassword`, `getConnection`, ...    
 
 List of supported libraries and classes (partial support) for the last release :    
 
