@@ -26,14 +26,15 @@ This extension also serve as a sample for plugin.nuspec, folder structure, black
 # In what situation should you install this extension?
 When your JEE application uses some unsupported DBCP library, and you want to enable User input check Data flow analyzer.    
 List of supported libraries for the last release :    
-| Library name             | package | class | support | promoted in std AIP env profile since version |
-| -------------------------|:-------:|:-----:|:-------:|:-----------------------------|
-| c3p0       | com.mchange.v2.c3p0 | ComboPooledDataSource |  | not yet |
-| c3p0       | com.mchange.v2.c3p0 | AbstractComboPooledDataSource |  | not yet |
-| Jsch       | com.jcraft.jsch | Session |  | not yet |
-| Apache Commons DBCP | org.apache.commons.dbcp2 | BasicDataSource |  | not yet |
-| Apache Commons DBCP | org.apache.commons.dbcp2 | PoolingDataSource |  | not yet |
-| postgreSQL | org.postgresql.ds.common | BaseDataSource |  | not yet |
+
+| Library name             | package                  | class | support | promoted in std AIP env profile since version |
+| -------------------------|:------------------------:|:-----:|:-------:| :-------------------------------------------- |
+| c3p0                     | com.mchange.v2.c3p0      | ComboPooledDataSource         |  | not yet |
+| c3p0                     | com.mchange.v2.c3p0      | AbstractComboPooledDataSource |  | not yet |
+| Jsch                     | com.jcraft.jsch          | Session                       |  | not yet |
+| Apache Commons DBCP      | org.apache.commons.dbcp2 | BasicDataSource               |  | not yet |
+| Apache Commons DBCP      | org.apache.commons.dbcp2 | PoolingDataSource             |  | not yet |
+| postgreSQL               | org.postgresql.ds.common | BaseDataSource                |  | not yet |
 
 <a name="AIPcompatibility"></a>
 # CAST AIP versions compatibility
