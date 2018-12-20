@@ -40,6 +40,7 @@ List of supported libraries and classes (partial support) for the last release :
 | Apache Commons DBCP      | org.apache.commons.dbcp2 | BasicDataSource              | not yet |
 | Apache Commons DBCP      | org.apache.commons.dbcp2 | PoolingDataSource            | not yet |
 | PostgreSQL JDBC Driver   | org.postgresql.ds.common | BaseDataSource               | not yet |
+| Java Simplified Encryption | org.jasypt.encryption.pbe.config | SimpleStringPBEConfig| not yet |
 
 
 
@@ -138,5 +139,8 @@ none
 * Bug fix : changed all [cast#lib]Network.sendcredential to [cast#lib]Network.sendCredential
 
 ## Version 2.2.0 Release Notes
-* Some future release based on feedback and new needs.
+* Added SimpleStringPBEConfig.setPassword(String password) for library Java Simplified Encryption (org.jasypt.encryption.pbe.config)
+
+## Version 2.2.1 Release Notes
+* For future release
 
