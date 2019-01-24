@@ -41,7 +41,7 @@ List of supported libraries and classes (partial support) for the last release :
 | Apache Commons DBCP      | org.apache.commons.dbcp2 | PoolingDataSource            | not yet |
 | PostgreSQL JDBC Driver   | org.postgresql.ds.common | BaseDataSource               | not yet |
 | Java Simplified Encryption | org.jasypt.encryption.pbe.config | SimpleStringPBEConfig| not yet |
-
+| SecureBlackbox.SFTP      | SecureBlackbox.SFTPClient | TElSimpleSFTPClient         | not yet |
 
 
 <a name="AIPcompatibility"></a>
@@ -141,6 +141,6 @@ none
 ## Version 2.2.0 Release Notes
 * Added SimpleStringPBEConfig.setPassword(String password) for library Java Simplified Encryption (org.jasypt.encryption.pbe.config)
 
-## Version 2.2.1 Release Notes
-* For future release
+## Version 2.3.0 Release Notes
+* Added .NET and Java methods for TElSimpleSFTPClient, an implementation for SSH File Transfer Protocol from [SecureBlackbox.SFTP] library
 
