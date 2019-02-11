@@ -43,18 +43,23 @@ List of supported libraries and classes (partial support) for the last release :
 | Java Simplified Encryption | org.jasypt.encryption.pbe.config.SimpleStringPBEConfig| not yet |
 | SecureBlackbox.SFTP      | SecureBlackbox.SFTPClient.TElSimpleSFTPClient           | not yet |
 
+Upside:
+| Alibaba Druid            | com.alibaba.druid.pool.DruidDataSource              | not yet |
+| HikariCP                 | com.zaxxer.hikari.HikariDataSource                  | not yet |
+| Vibur                    | org.vibur.dbcp.ViburDBCPDataSource                  | not yet |
+
 
 <a name="AIPcompatibility"></a>
 # CAST AIP versions compatibility
 
-This extension is compatible with all AIP versions from 8.3.3 and above, and will be also in future versions.
+This extension is compatible with **all AIP versions from 8.3.3** and above, and will be also in future versions.
 
 <a name="SupportedDBMS"></a>
 # Supported DBMS servers
 
 This extension is compatible with the following DBMS servers (hosting the Analysis Service):
 
-| CAST AIP release       | CSS2 | Oracle | Microsoft |
+| CAST AIP release       | CSS2 and CSS3 | Oracle | Microsoft |
 | -----------------------|:----:|:------:|:--------: |
 | All supported releases |   ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)  |    ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)   |    ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)    | 
 
@@ -83,7 +88,7 @@ Follow the process described in [Dataflow SME kit](https://extend.castsoftware.c
 As for any analysis, the following checks must be performed in order to ensure correct results:       
 * Check the logs described below:     
 **SecurityAnalyzer.log**     
-1) Check that the custom blackbox named **`sendCredentials_addon_2.1.0`** has been loaded correctly as follow:              
+1) Check that the custom blackbox named **`sendCredentials_addon_2.1.0`** (version will vary) has been loaded correctly as follow:              
 
 2018-11-27 23:27:46,500 INFO  CastIL.Application AddBlackbox Adding blackbox C:\ProgramData\CAST\CAST\Extensions\com.castsoftware.uc.sendcredentials.blackboxes.2.1.1\configuration\blackboxes\sendcredentials.blackbox.xml
 2018-11-27 23:27:46,505 INFO  CastIL.Blackboxes.BlackBoxHelper **Validate Validating sendCredentials_addon_2.1.0**
@@ -128,6 +133,8 @@ none
 
 - methods other than setUser, setPassword, getConnection and ctor+  should be defined as collection    
 - A complete coverage should use interface and class definition, as available for blackbox definition.
+- Manage sendCredential methods of javax.security.auth.callback.Callback , PasswordCallback and others
+- Manage sendCredential methods of XYZ
 
 ## Release Notes
 
@@ -143,4 +150,7 @@ none
 
 ## Version 2.3.0 Release Notes
 * Added .NET and Java methods for TElSimpleSFTPClient, an implementation for SSH File Transfer Protocol from [SecureBlackbox.SFTP] library
+
+## Version 2.4.0 Release Notes
+* TOBE : add sendCredential methods from JDBC connection pool JMH benchmark app, mostly in BenchBase.java
 
