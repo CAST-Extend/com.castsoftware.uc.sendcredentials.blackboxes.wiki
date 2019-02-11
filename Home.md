@@ -23,7 +23,7 @@ This extension provides a blackbox file defining additional sendCredential metho
 
 <a name="situation"></a>
 # In what situation should you install this extension?
-When your JEE application uses some unsupported DBCP, JDBC or other libraries having sendCredendial methods, and you want to enable User input check Data flow analyzer for the rules **CWE-798: Use of hard-coded credentials**.
+When your JEE application uses some unsupported DBCP, JDBC or other libraries having sendCredendial methods, and you want to enable User input check Data flow analyzer for the rule **CWE-798: Use of hard-coded credentials**.
 
 How can one notice such a configuration is required ?
 When a sendCredential method is listed in the SecurityAnalyzer.log after the message :    
@@ -32,16 +32,16 @@ Please note that sendCredential methods usually are named: `setUser`, `setUserna
 
 List of supported libraries and classes (partial support) for the last release :    
 
-| Library name             | package                  | class                        | promoted in AIP since V. |
-| -------------------------|:------------------------ |:-----------------------------| :----------------------- |
-| c3p0                     | com.mchange.v2.c3p0      | ComboPooledDataSource        | not yet |
-| c3p0                     | com.mchange.v2.c3p0      | AbstractComboPooledDataSource| not yet |
-| Jsch                     | com.jcraft.jsch          | Session                      | not yet |
-| Apache Commons DBCP      | org.apache.commons.dbcp2 | BasicDataSource              | not yet |
-| Apache Commons DBCP      | org.apache.commons.dbcp2 | PoolingDataSource            | not yet |
-| PostgreSQL JDBC Driver   | org.postgresql.ds.common | BaseDataSource               | not yet |
-| Java Simplified Encryption | org.jasypt.encryption.pbe.config | SimpleStringPBEConfig| not yet |
-| SecureBlackbox.SFTP      | SecureBlackbox.SFTPClient | TElSimpleSFTPClient         | not yet |
+| Library name             | class package name                        | promoted in AIP since V. |
+| -------------------------|:----------------------------------------- |:----------------------- |
+| c3p0                     | com.mchange.v2.c3p0.ComboPooledDataSource        | not yet |
+| c3p0                     | com.mchange.v2.c3p0.AbstractComboPooledDataSource| not yet |
+| Jsch                     | com.jcraft.jsch.Session                          | not yet |
+| Apache Commons DBCP      | org.apache.commons.dbcp2.BasicDataSource              | not yet |
+| Apache Commons DBCP      | org.apache.commons.dbcp2.PoolingDataSource            | not yet |
+| PostgreSQL JDBC Driver   | org.postgresql.ds.common.BaseDataSource               | not yet |
+| Java Simplified Encryption | org.jasypt.encryption.pbe.config.SimpleStringPBEConfig| not yet |
+| SecureBlackbox.SFTP      | SecureBlackbox.SFTPClient.TElSimpleSFTPClient           | not yet |
 
 
 <a name="AIPcompatibility"></a>
