@@ -46,7 +46,7 @@ List of supported libraries and classes (partial support) for the last release :
 Upside:     
 | Alibaba Druid            | com.alibaba.druid.pool.DruidDataSource                    | not yet |     
 | HikariCP                 | com.zaxxer.hikari.HikariDataSource                        | not yet |     
-| Vibur                    | org.vibur.dbcp.ViburDBCPDataSource                        | not yet | 
+| Vibur                    | org.vibur.dbcp.ViburDBCPDataSource                        | not yet |     
 | Apache Commons DBCP      | org.apache.commons.dbcp.datasources.PerUserPoolDataSource | not yet |     
 | Apache Commons DBCP      | org.apache.commons.dbcp.datasources.SharedPoolDataSource  | not yet |    
 
