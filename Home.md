@@ -19,34 +19,36 @@ The extension is published under GNU LGPL v3 open source license
 
 <a name="introduction"></a>
 # Introduction 
-This extension provides a blackbox file defining additional sendCredential methods as target for **CWE-798: Use of hard-coded credentials**.
+This extension provides a blackbox file defining additional `sendCredential methods` from several frameworks not covered by the standard configuration. The extension defines these methods as target for **CWE-798: Use of hard-coded credentials**.
 
 <a name="situation"></a>
 # In what situation should you install this extension?
-When your JEE application uses some unsupported DBCP, JDBC or other libraries having sendCredendial methods, and you want to enable User input check Data flow analyzer for the rule **CWE-798: Use of hard-coded credentials**.
+When your JEE application uses some unsupported DBCP, JDBC or other libraries having sendCredendial methods, and you want to enable User input check Data flow analyzer with accurate results for the rule **CWE-798: Use of hard-coded credentials**.
 
 How can one notice such a configuration is required ?
-When a sendCredential method is listed in the SecurityAnalyzer.log after the message :    
+When a `sendCredential method` is listed in the SecurityAnalyzer.log after the message :    
 **`2018-11-17 11:14:52,870 WARN  SecurityAnalyzer.BlackboxDynamic BlackboxInputsAndTargets Method without implementation:`**    
-Please note that sendCredential methods usually are named: `setUser`, `setUsername`, `setPassword`, `getConnection`, ...    
+Please note that sendCredential methods usually are named: `setUser`, `setUsername`, `setPassword` but also `getConnection`, ...    
 
 List of supported libraries and classes (partial support) for the last release :    
 
 | Library name             | class package name                        | promoted in AIP since V. |
 | -------------------------|:----------------------------------------- |:----------------------- |
-| c3p0                     | com.mchange.v2.c3p0.ComboPooledDataSource        | not yet |
-| c3p0                     | com.mchange.v2.c3p0.AbstractComboPooledDataSource| not yet |
-| Jsch                     | com.jcraft.jsch.Session                          | not yet |
-| Apache Commons DBCP      | org.apache.commons.dbcp2.BasicDataSource              | not yet |
-| Apache Commons DBCP      | org.apache.commons.dbcp2.PoolingDataSource            | not yet |
+| c3p0                     | com.mchange.v2.c3p0.ComboPooledDataSource             | not yet |
+| c3p0                     | com.mchange.v2.c3p0.AbstractComboPooledDataSource     | not yet |
+| Jsch                     | com.jcraft.jsch.Session                               | not yet |
+| Apache Commons DBCP v2   | org.apache.commons.dbcp2.BasicDataSource              | not yet |
+| Apache Commons DBCP v2   | org.apache.commons.dbcp2.PoolingDataSource            | not yet |
 | PostgreSQL JDBC Driver   | org.postgresql.ds.common.BaseDataSource               | not yet |
 | Java Simplified Encryption | org.jasypt.encryption.pbe.config.SimpleStringPBEConfig| not yet |
 | SecureBlackbox.SFTP      | SecureBlackbox.SFTPClient.TElSimpleSFTPClient           | not yet |
 
-Upside:
-| Alibaba Druid            | com.alibaba.druid.pool.DruidDataSource              | not yet |
-| HikariCP                 | com.zaxxer.hikari.HikariDataSource                  | not yet |
-| Vibur                    | org.vibur.dbcp.ViburDBCPDataSource                  | not yet |
+Upside:     
+| Alibaba Druid            | com.alibaba.druid.pool.DruidDataSource                    | not yet |     
+| HikariCP                 | com.zaxxer.hikari.HikariDataSource                        | not yet |     
+| Vibur                    | org.vibur.dbcp.ViburDBCPDataSource                        | not yet | 
+| Apache Commons DBCP      | org.apache.commons.dbcp.datasources.PerUserPoolDataSource | not yet |     
+| Apache Commons DBCP      | org.apache.commons.dbcp.datasources.SharedPoolDataSource  | not yet |    
 
 
 <a name="AIPcompatibility"></a>
@@ -143,7 +145,7 @@ none
 *  Define 12 target methods for SendCredential, for 3 DBCP libraries + 1 SSH2 implementation
 
 ## Version 2.1.1 Release Notes
-* Bug fix : changed all [cast#lib]Network.sendcredential to [cast#lib]Network.sendCredential
+* Bug fix : typo fixed : changed all [cast#lib]Network.sendcredential to [cast#lib]Network.sendCredential
 
 ## Version 2.2.0 Release Notes
 * Added SimpleStringPBEConfig.setPassword(String password) for library Java Simplified Encryption (org.jasypt.encryption.pbe.config)
