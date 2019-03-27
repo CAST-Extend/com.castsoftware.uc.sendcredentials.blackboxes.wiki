@@ -37,6 +37,7 @@ List of supported libraries and classes (partial support) for the last release :
 | c3p0                     | com.mchange.v2.c3p0.ComboPooledDataSource             | not yet |
 | c3p0                     | com.mchange.v2.c3p0.AbstractComboPooledDataSource     | not yet |
 | Jsch                     | com.jcraft.jsch.Session                               | not yet |
+| Jsch                     | com.jcraft.jsch.JSch                                  | not yet |
 | Apache Commons DBCP v2   | org.apache.commons.dbcp2.BasicDataSource              | not yet |
 | Apache Commons DBCP v2   | org.apache.commons.dbcp2.PoolingDataSource            | not yet |
 | PostgreSQL JDBC Driver   | org.postgresql.ds.common.BaseDataSource               | not yet |
@@ -133,7 +134,7 @@ none
 <a name="Limitations"></a>
 # Limitations and potential enhancements
 
-- methods other than setUser, setPassword, getConnection and ctor+  should be defined as collection    
+- methods other than setUser, setPassword, getConnection, getSession,... and ctor+  should be defined as collection    
 - A complete coverage should use interface and class definition, as available for blackbox definition.
 - Manage sendCredential methods of javax.security.auth.callback.Callback , PasswordCallback and others
 - Manage sendCredential methods of XYZ
@@ -154,5 +155,8 @@ none
 * Added .NET and Java methods for TElSimpleSFTPClient, an implementation for SSH File Transfer Protocol from [SecureBlackbox.SFTP] library
 
 ## Version 2.4.0 Release Notes
+* Added class JSch for JSch library (previous support was limited to com.jcraft.jsch.Session class)
+
+## Version 2.5.0 Release Notes
 * TOBE : add sendCredential methods from JDBC connection pool JMH benchmark app, mostly in BenchBase.java
 
