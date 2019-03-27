@@ -54,7 +54,9 @@ Upside:
 | Vibur                    | org.vibur.dbcp.ViburDBCPDataSource                        | not yet |     
 | Apache Commons DBCP      | org.apache.commons.dbcp.datasources.PerUserPoolDataSource | not yet |     
 | Apache Commons DBCP      | org.apache.commons.dbcp.datasources.SharedPoolDataSource  | not yet |   
-| Apache Tomcat JDBC Pool  | org.apache.tomcat.jdbc.pool.PoolProperties                | not yet |   
+| Apache Tomcat JDBC Pool  | org.apache.tomcat.jdbc.pool.PoolProperties                | not yet |  
+| Spring Security oAuth2   | org.springframework.security.oauth2.client.token.grant.password.ResourceOwnerPasswordResourceDetails | not yet | 
+
  
 
 
