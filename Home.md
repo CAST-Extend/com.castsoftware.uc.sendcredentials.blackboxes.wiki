@@ -47,13 +47,15 @@ List of supported libraries and classes (partial support) for the last release :
 | IBM Data Server Driver for JDBC and SQLJ | com.ibm.db2.jcc.DB2SimpleDataSource     | not yet |
 | IBM Data Server Driver for JDBC and SQLJ | com.ibm.db2.jcc.DB2ConnectionPoolDataSource  | not yet |
 | IBM Data Server Driver for JDBC and SQLJ | com.ibm.db2.jcc.DB2XADataSource         | not yet |
+| HikariCP                 | com.zaxxer.hikari.HikariConfig                          | not yet | 
 
 Upside:     
-| Alibaba Druid            | com.alibaba.druid.pool.DruidDataSource                    | not yet |     
-| HikariCP                 | com.zaxxer.hikari.HikariDataSource                        | not yet |     
+| Alibaba Druid            | com.alibaba.druid.pool.DruidDataSource                    | not yet |         
 | Vibur                    | org.vibur.dbcp.ViburDBCPDataSource                        | not yet |     
 | Apache Commons DBCP      | org.apache.commons.dbcp.datasources.PerUserPoolDataSource | not yet |     
-| Apache Commons DBCP      | org.apache.commons.dbcp.datasources.SharedPoolDataSource  | not yet |    
+| Apache Commons DBCP      | org.apache.commons.dbcp.datasources.SharedPoolDataSource  | not yet |   
+| Apache Tomcat JDBC Pool  | org.apache.tomcat.jdbc.pool.PoolProperties                | not yet |   
+ 
 
 
 <a name="AIPcompatibility"></a>
@@ -163,5 +165,8 @@ none
 * Added 4 classes for IBM Data Server Driver for JDBC and SQLJ
 
 ## Version 2.5.0 Release Notes
+* Added 3 methods of class com.zaxxer.hikari.HikariConfig
+
+## Version 2.6.0 Release Notes
 * TOBE : add sendCredential methods from JDBC connection pool JMH benchmark app, mostly in BenchBase.java
 
