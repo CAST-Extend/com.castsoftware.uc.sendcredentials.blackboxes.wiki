@@ -43,6 +43,10 @@ List of supported libraries and classes (partial support) for the last release :
 | PostgreSQL JDBC Driver   | org.postgresql.ds.common.BaseDataSource               | not yet |
 | Java Simplified Encryption | org.jasypt.encryption.pbe.config.SimpleStringPBEConfig| not yet |
 | SecureBlackbox.SFTP      | SecureBlackbox.SFTPClient.TElSimpleSFTPClient           | not yet |
+| IBM Data Server Driver for JDBC and SQLJ | com.ibm.db2.jcc.DB2BaseDataSource       | not yet |
+| IBM Data Server Driver for JDBC and SQLJ | com.ibm.db2.jcc.DB2SimpleDataSource     | not yet |
+| IBM Data Server Driver for JDBC and SQLJ | com.ibm.db2.jcc.DB2ConnectionPoolDataSource  | not yet |
+| IBM Data Server Driver for JDBC and SQLJ | com.ibm.db2.jcc.DB2XADataSource         | not yet |
 
 Upside:     
 | Alibaba Druid            | com.alibaba.druid.pool.DruidDataSource                    | not yet |     
@@ -156,6 +160,7 @@ none
 
 ## Version 2.4.0 Release Notes
 * Added class JSch for JSch library (previous support was limited to com.jcraft.jsch.Session class)
+* Added 4 classes for IBM Data Server Driver for JDBC and SQLJ
 
 ## Version 2.5.0 Release Notes
 * TOBE : add sendCredential methods from JDBC connection pool JMH benchmark app, mostly in BenchBase.java
