@@ -50,12 +50,15 @@ List of supported libraries and classes (partial support) for the last release :
 | HikariCP                 | com.zaxxer.hikari.HikariConfig                          | not yet | 
 
 Upside:     
-| Alibaba Druid            | com.alibaba.druid.pool.DruidDataSource                    | not yet |         
-| Vibur                    | org.vibur.dbcp.ViburDBCPDataSource                        | not yet |     
-| Apache Commons DBCP      | org.apache.commons.dbcp.datasources.PerUserPoolDataSource | not yet |     
-| Apache Commons DBCP      | org.apache.commons.dbcp.datasources.SharedPoolDataSource  | not yet |   
-| Apache Tomcat JDBC Pool  | org.apache.tomcat.jdbc.pool.PoolProperties                | not yet |  
-| Spring Security oAuth2   | org.springframework.security.oauth2.client.token.grant.password.ResourceOwnerPasswordResourceDetails | not yet | 
+| Alibaba Druid            | com.alibaba.druid.pool.DruidDataSource                    | not yet defined|         
+| Vibur                    | org.vibur.dbcp.ViburDBCPDataSource                        | not yet defined|     
+| Apache Commons DBCP      | org.apache.commons.dbcp.datasources.PerUserPoolDataSource | not yet defined|     
+| Apache Commons DBCP      | org.apache.commons.dbcp.datasources.SharedPoolDataSource  | not yet defined|   
+| Apache Tomcat JDBC Pool  | org.apache.tomcat.jdbc.pool.PoolProperties                | not yet defined|  
+| Spring Security oAuth2   | org.springframework.security.oauth2.client.token.grant.password.ResourceOwnerPasswordResourceDetails | not yet defined| 
+| Java Security            | javax.security.auth.callback.Callback , PasswordCallback and others | not yet defined| 
+and more to come as soon as reported by observation in the field and systematic researches
+
 
  
 
@@ -142,10 +145,9 @@ none
 <a name="Limitations"></a>
 # Limitations and potential enhancements
 
-- methods other than setUser, setPassword, getConnection, getSession,... and ctor+  should be defined as collection    
-- A complete coverage should use interface and class definition, as available for blackbox definition.
-- Manage sendCredential methods of javax.security.auth.callback.Callback , PasswordCallback and others
-- Manage sendCredential methods of XYZ
+- methods other than setUser, setPassword, getConnection, getSession,... and ctor+  could be defined as collection    
+- A complete coverage of DBCPs should use `interface` once rather than each specific class definition, since this is a powerful feature in blackbox definitions: no need to explicitely declare all classes implementing the interface.    
+- Add sendCredential methods of libraries listed in `Upside` paragraph above (just after the table listing the coverage.    
 
 ## Release Notes
 
