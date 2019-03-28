@@ -36,26 +36,31 @@ List of supported libraries and classes (partial support) for the last release :
 | -------------------------|:----------------------------------------- |:----------------------- |
 | c3p0                     | com.mchange.v2.c3p0.ComboPooledDataSource             | not yet |
 | c3p0                     | com.mchange.v2.c3p0.AbstractComboPooledDataSource     | not yet |
-| Jsch                     | com.jcraft.jsch.Session                               | not yet |
-| Jsch                     | com.jcraft.jsch.JSch                                  | not yet |
+| Apache Commons DBCP      | org.apache.commons.dbcp.datasources.PerUserPoolDataSource | not yet |     
+| Apache Commons DBCP      | org.apache.commons.dbcp.datasources.SharedPoolDataSource  | not yet |   
 | Apache Commons DBCP v2   | org.apache.commons.dbcp2.BasicDataSource              | not yet |
 | Apache Commons DBCP v2   | org.apache.commons.dbcp2.PoolingDataSource            | not yet |
 | PostgreSQL JDBC Driver   | org.postgresql.ds.common.BaseDataSource               | not yet |
-| Java Simplified Encryption | org.jasypt.encryption.pbe.config.SimpleStringPBEConfig| not yet |
-| SecureBlackbox.SFTP      | SecureBlackbox.SFTPClient.TElSimpleSFTPClient           | not yet |
+| PostgreSQL JDBC Driver   | org.postgresql.ds.common.PGSimpleDataSource           | not yet |
 | IBM Data Server Driver for JDBC and SQLJ | com.ibm.db2.jcc.DB2BaseDataSource       | not yet |
 | IBM Data Server Driver for JDBC and SQLJ | com.ibm.db2.jcc.DB2SimpleDataSource     | not yet |
 | IBM Data Server Driver for JDBC and SQLJ | com.ibm.db2.jcc.DB2ConnectionPoolDataSource  | not yet |
 | IBM Data Server Driver for JDBC and SQLJ | com.ibm.db2.jcc.DB2XADataSource         | not yet |
 | HikariCP                 | com.zaxxer.hikari.HikariConfig                          | not yet | 
+| Jsch                     | com.jcraft.jsch.Session                               | not yet |
+| Jsch                     | com.jcraft.jsch.JSch                                  | not yet |
+| SecureBlackbox.SFTP      | SecureBlackbox.SFTPClient.TElSimpleSFTPClient           | not yet |
+| Ganymede SSH-2           | ch.ethz.ssh2.Connection                                 | not yet |
+ Java Simplified Encryption | org.jasypt.encryption.pbe.config.SimpleStringPBEConfig| not yet |
+| Zip4j                    | net.lingala.zip4j.model.ZipParameters                   | not yet |
 
 Upside:     
 | Alibaba Druid            | com.alibaba.druid.pool.DruidDataSource                    | not yet defined|         
 | Vibur                    | org.vibur.dbcp.ViburDBCPDataSource                        | not yet defined|     
-| Apache Commons DBCP      | org.apache.commons.dbcp.datasources.PerUserPoolDataSource | not yet defined|     
-| Apache Commons DBCP      | org.apache.commons.dbcp.datasources.SharedPoolDataSource  | not yet defined|   
 | Apache Tomcat JDBC Pool  | org.apache.tomcat.jdbc.pool.PoolProperties                | not yet defined|  
-| Spring Security oAuth2   | org.springframework.security.oauth2.client.token.grant.password.ResourceOwnerPasswordResourceDetails | not yet defined| 
+| Spring Security oAuth2   | org.springframework.security.oauth2.client.token.grant.password.ResourceOwnerPasswordResourceDetails  | not yet defined|
+| Spring Security oAuth2   |
+org.springframework.security.oauth2.client.resource.BaseOAuth2ProtectedResourceDetails    | not yet defined|
 | Java Security            | javax.security.auth.callback.Callback , PasswordCallback and others | not yet defined| 
 and more to come as soon as reported by observation in the field and systematic researches
 
