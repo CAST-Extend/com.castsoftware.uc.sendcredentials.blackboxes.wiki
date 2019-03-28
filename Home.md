@@ -59,9 +59,8 @@ Upside:
 | Vibur                    | org.vibur.dbcp.ViburDBCPDataSource                        | not yet defined|     
 | Apache Tomcat JDBC Pool  | org.apache.tomcat.jdbc.pool.PoolProperties                | not yet defined|  
 | Spring Security oAuth2   | org.springframework.security.oauth2.client.token.grant.password.ResourceOwnerPasswordResourceDetails  | not yet defined|
-| Spring Security oAuth2   |
-org.springframework.security.oauth2.client.resource.BaseOAuth2ProtectedResourceDetails    | not yet defined|
-| Java Security            | javax.security.auth.callback.Callback , PasswordCallback and others | not yet defined| 
+| Spring Security oAuth2   | org.springframework.security.oauth2.client.resource.BaseOAuth2ProtectedResourceDetails | not yet defined|
+| Java Security            | javax.security.auth.callback.Callback , PasswordCallback and others | not yet defined|   
 and more to come as soon as reported by observation in the field and systematic researches
 
 
@@ -177,5 +176,8 @@ none
 * Added 3 methods of class com.zaxxer.hikari.HikariConfig
 
 ## Version 2.6.0 Release Notes
+* Added 3 classes (PGSimpleDataSource, Zip4j, ch.ethz.ssh2.Connection)    
+
+## Version 2.7.0 Release Notes
 * TOBE : add sendCredential methods from JDBC connection pool JMH benchmark app, mostly in BenchBase.java
 
