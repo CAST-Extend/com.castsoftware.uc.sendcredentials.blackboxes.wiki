@@ -30,7 +30,7 @@ When a `sendCredential method` is listed in the SecurityAnalyzer.log after the m
 **`2018-11-17 11:14:52,870 WARN  SecurityAnalyzer.BlackboxDynamic BlackboxInputsAndTargets Method without implementation:`**    
 Please note that sendCredential methods usually are named: `setUser`, `setUsername`, `setPassword` but also `getConnection`, ...    
 
-List of supported libraries and classes (partial support) for the last release :    
+**List of supported libraries and classes** (partial support) for the last release :    
 
 | Library name             | class package name                        | promoted in AIP since V. |
 | -------------------------|:----------------------------------------- |:----------------------- |
@@ -54,7 +54,7 @@ List of supported libraries and classes (partial support) for the last release :
 | Java Simplified Encryption | org.jasypt.encryption.pbe.config.SimpleStringPBEConfig| not yet |
 | Zip4j                    | net.lingala.zip4j.model.ZipParameters                   | not yet |
 
-Upside (not yet implemented)
+**Upside** (not yet implemented)
 
 | Library name             | class package name                        | status                  |
 | -------------------------|:----------------------------------------- |:----------------------- |
@@ -62,9 +62,9 @@ Upside (not yet implemented)
 | Vibur                    | org.vibur.dbcp.ViburDBCPDataSource                 | not yet defined|     
 | Apache Tomcat JDBC Pool  | org.apache.tomcat.jdbc.pool.PoolProperties         | not yet defined|  
 | Spring Security oAuth2   | org.springframework.security.oauth2.client.token.grant.password.ResourceOwnerPasswordResourceDetails | not yet defined|
-
 | Spring Security oAuth2   | org.springframework.security.oauth2.client.resource.BaseOAuth2ProtectedResourceDetails | not yet defined|
-| Java Security            | javax.security.auth.callback.Callback , PasswordCallback and others | not yet defined|   
+| Java Security            | javax.security.auth.callback.Callback , PasswordCallback and others | not yet defined|     
+
 and more to come as soon as reported by observation in the field and systematic researches
 
 
