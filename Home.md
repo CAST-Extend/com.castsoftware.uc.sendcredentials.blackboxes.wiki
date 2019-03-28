@@ -51,10 +51,10 @@ List of supported libraries and classes (partial support) for the last release :
 | Jsch                     | com.jcraft.jsch.JSch                                  | not yet |
 | SecureBlackbox.SFTP      | SecureBlackbox.SFTPClient.TElSimpleSFTPClient           | not yet |
 | Ganymede SSH-2           | ch.ethz.ssh2.Connection                                 | not yet |
- Java Simplified Encryption | org.jasypt.encryption.pbe.config.SimpleStringPBEConfig| not yet |
+| Java Simplified Encryption | org.jasypt.encryption.pbe.config.SimpleStringPBEConfig| not yet |
 | Zip4j                    | net.lingala.zip4j.model.ZipParameters                   | not yet |
 
-Upside (not yet implemented):     
+Upside (not yet implemented)
 | Library name             | class package name                        | status                  |
 | -------------------------|:----------------------------------------- |:----------------------- |
 | Alibaba Druid            | com.alibaba.druid.pool.DruidDataSource                    | not yet defined|         
