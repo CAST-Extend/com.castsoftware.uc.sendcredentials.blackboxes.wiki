@@ -67,7 +67,9 @@ Please note that sendCredential methods usually are named: `setUser`, `setUserna
 | Apache Tomcat JDBC Pool  | org.apache.tomcat.jdbc.pool.PoolProperties         | not yet defined|  
 | Spring Security oAuth2   | org.springframework.security.oauth2.client.token.grant.password.ResourceOwnerPasswordResourceDetails | not yet defined|
 | Spring Security oAuth2   | org.springframework.security.oauth2.client.resource.BaseOAuth2ProtectedResourceDetails | not yet defined|
-| Java Security            | javax.security.auth.callback.Callback , PasswordCallback and others | not yet defined|     
+| Java Security            | javax.security.auth.callback.Callback , PasswordCallback and others | not yet defined|    
+| Apache HttpClient        | UsernamePasswordCredentials                                         | not yet defined|   
+ 
 
 and more to come as soon as reported by observation in the field and systematic researches
 
