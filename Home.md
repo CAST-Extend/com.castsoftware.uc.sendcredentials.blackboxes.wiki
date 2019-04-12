@@ -76,7 +76,7 @@ Please note that sendCredential methods usually are named: `setUser`, `setUserna
 | Maverick Legacy Client   | com.maverick.ssh.SshAuthentication (Interface) , Ssh2Client...      | not yet defined| 
 | SSHv2 library for Java   | net.schmizz.sshj.SSHClient                                          | not yet defined| 
 | JAAS                     | javax.security.auth.kerberos.KerberosKey                            | not yet defined|
-
+| Apache                   | org.apache.http.auth.NTCredentials                                  | not yet defined|
  
 
 and more to come as soon as reported by observation in the field and systematic researches
