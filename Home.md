@@ -200,5 +200,6 @@ none
 * Added 3 classes : 1 class Hikari + 2 classes Spring Security
 
 ## Version 2.8.0 Release Notes
-* TOBE : add sendCredential methods from JDBC connection pool JMH benchmark app, mostly in BenchBase.java
+* TOBE : add sendCredential methods from JDBC connection pools of JMH benchmark app, mostly in BenchBase.java
+* add OracleDataSource (listed in Upside). Found X times.
 
