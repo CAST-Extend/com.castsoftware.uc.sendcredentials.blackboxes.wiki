@@ -79,7 +79,7 @@ Please note that sendCredential methods usually are named: `setUser`, `setUserna
 | Apache Http Credentials  | 3 classes implementing Interface org.apache.http.auth.Credentials (1 already PREDEFINED)   | not yet defined|
 | Java net Authenticator   | java.net.PasswordAuthentication                                     | not yet defined|
 | Tomcat    | org.apache.catalina.startup.Tomcat.addUser(java.lang.String user, java.lang.String pass) | not yet defined| 
-
+| More SSH Java clients   | See http://linuxmafia.com/ssh/java.html                                  | not yet defined|
 
 
 and more to come as soon as reported by observation in the field and systematic researches
