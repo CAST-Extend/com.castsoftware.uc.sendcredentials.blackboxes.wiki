@@ -16,6 +16,7 @@ The extension is published under GNU LGPL v3 open source license
    - [List of quality rules](#rules)
 - [Known issues](#KnownIssues)
 - [Limitations and potential enhancements](#Limitations)
+- [Release Notes](#RNs)
 
 <a name="introduction"></a>
 # Introduction 
@@ -171,6 +172,7 @@ none
 - A complete coverage of DBCPs should use `interface` once rather than each specific class definition, since this is a powerful feature in blackbox definitions: no need to explicitely declare all classes implementing the interface.    
 - Add sendCredential methods of libraries listed in `Upside` paragraph above (just after the table listing the coverage.    
 
+<a name="RNs"></a>
 ## Release Notes
 
 ## Version 2.1.0 Release Notes
