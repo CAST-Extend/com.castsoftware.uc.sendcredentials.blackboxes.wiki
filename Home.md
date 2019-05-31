@@ -65,7 +65,8 @@ Please note that sendCredential methods usually are named: `setUser`, `setUserna
 | Alibaba Druid            | com.alibaba.druid.pool.DruidDataSource             | not yet defined|         
 | Vibur                    | org.vibur.dbcp.ViburDBCPDataSource                 | not yet defined|    
 | Oracle DataSource        | oracle.jdbc.pool.OracleDataSource                  | not yet defined|     
-| Oracle DBCP              | oracle.ucp.jdbc.PoolDataSource                     | not yet defined|    
+| Oracle Universal Connection Pool for JDBC| oracle.ucp.jdbc.PoolDataSource     | not yet defined|   
+| Oracle Universal Connection Pool for JDBC| oracle.ucp.jdbc.PoolDataSourceImpl | not yet defined|  
 | MySQL DataSource         | com.mysql.cj.jdbc.MysqlDataSource                  | not yet defined|    
 | MySQL DBCP               | ccom.mysql.cj.jdbc.MysqlConnectionPoolDataSource   | not yet defined|   
 | Apache Tomcat JDBC Pool  | org.apache.tomcat.jdbc.pool.PoolProperties         | not yet defined|  
