@@ -207,7 +207,7 @@ none
 ## Version 2.7.0 Release Notes
 * Added 3 classes : 1 class Hikari + 2 classes Spring Security
 
-## Version 2.8.0 Release Notes
+## Version 2.8.1 Release Notes
 * Added 4 classes : 2 classes C3P0 + 2 classes MongoCredential (Java and .NET clients)
 
 ## Version 2.9.0 Release Notes
