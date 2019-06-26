@@ -37,6 +37,8 @@ Please note that sendCredential methods usually are named: `setUser`, `setUserna
 | -------------------------|:----------------------------------------- |:----------------------- |
 | c3p0                     | com.mchange.v2.c3p0.ComboPooledDataSource             | not yet |
 | c3p0                     | com.mchange.v2.c3p0.AbstractComboPooledDataSource     | not yet |
+| c3p0                     | com.mchange.v2.c3p0.impl.AbstractPoolBackedDataSource | not yet |
+| c3p0                     | com.mchange.v2.c3p0.PoolBackedDataSource              | not yet |
 | Apache Commons DBCP      | org.apache.commons.dbcp.datasources.PerUserPoolDataSource | not yet |     
 | Apache Commons DBCP      | org.apache.commons.dbcp.datasources.SharedPoolDataSource  | not yet |   
 | Apache Commons DBCP v2   | org.apache.commons.dbcp2.BasicDataSource              | not yet |
@@ -57,6 +59,8 @@ Please note that sendCredential methods usually are named: `setUser`, `setUserna
 | Zip4j                    | net.lingala.zip4j.model.ZipParameters                   | not yet |
 | Spring Security          | org.springframework.security.core.userdetails.UserDetails| not yet |
 | Spring Security          | org.springframework.security.config.annotation.web.configurers.FormLoginConfigurer| not yet |
+| MongoDB Java client      | com.mongodb.MongoCredential                              | not yet |
+| MongoDB .NET Driver      | MongoDB.Driver.MongoCredential                           | not yet |
 
 **Upside** (not yet implemented)
 
@@ -83,7 +87,7 @@ Please note that sendCredential methods usually are named: `setUser`, `setUserna
 | Tomcat    | org.apache.catalina.startup.Tomcat.addUser(java.lang.String user, java.lang.String pass) | not yet defined| 
 | More SSH Java clients   | See http://linuxmafia.com/ssh/java.html                                  | not yet defined|
 | .NET SQL Server data provider| System.Data.SqlClient.SqlCredential                                 | not yet defined|
-| MongoDB client          | com.mongodb.MongoCredential                                              | not yet defined|
+
 
 and more to come as soon as reported by observation in the field and systematic researches
 
@@ -204,6 +208,8 @@ none
 * Added 3 classes : 1 class Hikari + 2 classes Spring Security
 
 ## Version 2.8.0 Release Notes
+* Added 4 classes : 2 classes C3P0 + 2 classes MongoCredential (Java and .NET clients)
+
+## Version 2.9.0 Release Notes
 * TOBE : add sendCredential methods from JDBC connection pools of JMH benchmark app, mostly in BenchBase.java
 * add OracleDataSource (listed in Upside). Found X times.
-
