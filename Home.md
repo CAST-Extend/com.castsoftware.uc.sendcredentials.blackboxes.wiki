@@ -58,9 +58,8 @@ Please note that sendCredential methods usually are named: `setUser`, `setUserna
 | Ganymede SSH-2           | ch.ethz.ssh2.Connection                                 | 8.3.16  |
 | Java Simplified Encryption | org.jasypt.encryption.pbe.config.SimpleStringPBEConfig| 8.3.16 |
 | Zip4j                    | net.lingala.zip4j.model.ZipParameters                   | 8.3.16 |
-| Spring Security          | org.springframework.security.core.userdetails.UserDetails| 8.3.16 |
-| Spring Security          | org.springframework.security.config.annotation.web.
-configurers.FormLoginConfigurer| 8.3.16 |
+| Spring Security          | org.sp....security.core.userdetails.UserDetails| 8.3.16 |
+| Spring Security          | org.sp....security.config.annotation.web.configurers.FormLoginConfigurer| 8.3.16 |
 | MongoDB Java client      | com.mongodb.MongoCredential                              | 8.3.16 |
 | MongoDB .NET Driver      | MongoDB.Driver.MongoCredential                           | 8.3.16 |
 
