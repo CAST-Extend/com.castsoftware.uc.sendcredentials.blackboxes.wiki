@@ -35,32 +35,33 @@ Please note that sendCredential methods usually are named: `setUser`, `setUserna
 
 | Library name             | class package name                        | promoted in AIP since V. |
 | -------------------------|:----------------------------------------- |:----------------------- |
-| c3p0                     | com.mchange.v2.c3p0.ComboPooledDataSource             | not yet |
-| c3p0                     | com.mchange.v2.c3p0.AbstractComboPooledDataSource     | not yet |
-| c3p0                     | com.mchange.v2.c3p0.impl.AbstractPoolBackedDataSource | not yet |
-| c3p0                     | com.mchange.v2.c3p0.PoolBackedDataSource              | not yet |
-| Apache Commons DBCP      | org.apache.commons.dbcp.datasources.PerUserPoolDataSource | not yet |     
-| Apache Commons DBCP      | org.apache.commons.dbcp.datasources.SharedPoolDataSource  | not yet |   
-| Apache Commons DBCP v2   | org.apache.commons.dbcp2.BasicDataSource              | not yet |
-| Apache Commons DBCP v2   | org.apache.commons.dbcp2.PoolingDataSource            | not yet |
-| PostgreSQL JDBC Driver   | org.postgresql.ds.common.BaseDataSource               | not yet |
-| PostgreSQL JDBC Driver   | org.postgresql.ds.common.PGSimpleDataSource           | not yet |
-| IBM Data Server Driver for JDBC and SQLJ | com.ibm.db2.jcc.DB2BaseDataSource       | not yet |
-| IBM Data Server Driver for JDBC and SQLJ | com.ibm.db2.jcc.DB2SimpleDataSource     | not yet |
-| IBM Data Server Driver for JDBC and SQLJ | com.ibm.db2.jcc.DB2ConnectionPoolDataSource  | not yet |
-| IBM Data Server Driver for JDBC and SQLJ | com.ibm.db2.jcc.DB2XADataSource         | not yet |
-| HikariCP                 | com.zaxxer.hikari.HikariConfig                          | not yet | 
-| HikariCP                 | com.zaxxer.hikari.HikariConfigMXBean                    | not yet | 
-| Jsch                     | com.jcraft.jsch.Session                                 | not yet |
-| Jsch                     | com.jcraft.jsch.JSch                                    | not yet |
-| SecureBlackbox.SFTP      | SecureBlackbox.SFTPClient.TElSimpleSFTPClient           | not yet |
-| Ganymede SSH-2           | ch.ethz.ssh2.Connection                                 | not yet |
-| Java Simplified Encryption | org.jasypt.encryption.pbe.config.SimpleStringPBEConfig| not yet |
-| Zip4j                    | net.lingala.zip4j.model.ZipParameters                   | not yet |
-| Spring Security          | org.springframework.security.core.userdetails.UserDetails| not yet |
-| Spring Security          | org.springframework.security.config.annotation.web.configurers.FormLoginConfigurer| not yet |
-| MongoDB Java client      | com.mongodb.MongoCredential                              | not yet |
-| MongoDB .NET Driver      | MongoDB.Driver.MongoCredential                           | not yet |
+| c3p0                     | com.mchange.v2.c3p0.ComboPooledDataSource             | 8.3.16 |
+| c3p0                     | com.mchange.v2.c3p0.AbstractComboPooledDataSource     | 8.3.16 |
+| c3p0                     | com.mchange.v2.c3p0.impl.AbstractPoolBackedDataSource | 8.3.16 |
+| c3p0                     | com.mchange.v2.c3p0.PoolBackedDataSource              | 8.3.16 |
+| Apache Commons DBCP      | org.apache.commons.dbcp.datasources.PerUserPoolDataSource | 8.3.16  |     
+| Apache Commons DBCP      | org.apache.commons.dbcp.datasources.SharedPoolDataSource  | 8.3.16  |   
+| Apache Commons DBCP v2   | org.apache.commons.dbcp2.BasicDataSource              | 8.3.16  |
+| Apache Commons DBCP v2   | org.apache.commons.dbcp2.PoolingDataSource            | 8.3.16  |
+| PostgreSQL JDBC Driver   | org.postgresql.ds.common.BaseDataSource               | 8.3.16  |
+| PostgreSQL JDBC Driver   | org.postgresql.ds.common.PGSimpleDataSource           | 8.3.16  |
+| IBM Data Server Driver for JDBC and SQLJ | com.ibm.db2.jcc.DB2BaseDataSource       | 8.3.16  |
+| IBM Data Server Driver for JDBC and SQLJ | com.ibm.db2.jcc.DB2SimpleDataSource     | 8.3.16  |
+| IBM Data Server Driver for JDBC and SQLJ | com.ibm.db2.jcc.DB2ConnectionPoolDataSource  | 8.3.16  |
+| IBM Data Server Driver for JDBC and SQLJ | com.ibm.db2.jcc.DB2XADataSource         | 8.3.16  |
+| HikariCP                 | com.zaxxer.hikari.HikariConfig                          | 8.3.16  | 
+| HikariCP                 | com.zaxxer.hikari.HikariConfigMXBean                    | 8.3.16  | 
+| Jsch                     | com.jcraft.jsch.Session                                 | 8.3.16  |
+| Jsch                     | com.jcraft.jsch.JSch                                    | 8.3.16  |
+| SecureBlackbox.SFTP      | SecureBlackbox.SFTPClient.TElSimpleSFTPClient           | 8.3.16 |
+| SecureBlackbox.SFTP .NET | SBSimpleSftp.TElSimpleSFTPClient                        | 8.3.16  |
+| Ganymede SSH-2           | ch.ethz.ssh2.Connection                                 | 8.3.16  |
+| Java Simplified Encryption | org.jasypt.encryption.pbe.config.SimpleStringPBEConfig| 8.3.16 |
+| Zip4j                    | net.lingala.zip4j.model.ZipParameters                   | 8.3.16 |
+| Spring Security          | org.springframework.security.core.userdetails.UserDetails| 8.3.16 |
+| Spring Security          | org.springframework.security.config.annotation.web.configurers.FormLoginConfigurer| 8.3.16 |
+| MongoDB Java client      | com.mongodb.MongoCredential                              | 8.3.16 |
+| MongoDB .NET Driver      | MongoDB.Driver.MongoCredential                           | 8.3.16 |
 
 **Upside** (not yet implemented)
 
