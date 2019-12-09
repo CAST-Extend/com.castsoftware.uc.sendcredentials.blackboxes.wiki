@@ -82,6 +82,7 @@ Please note that sendCredential methods usually are named: `setUser`, `setUserna
 | SshTools Java client     | com.sshtools.j2ssh.SshClient  - authPassword("username", "password")| not yet defined| 
 | Maverick Legacy Client   | com.maverick.ssh.SshAuthentication (Interface) , Ssh2Client...      | not yet defined| 
 | SSHv2 library for Java   | net.schmizz.sshj.SSHClient                                          | not yet defined| 
+| Trilead SSH-2 for Java   | com.trilead.ssh2.Connection                                         | not yet defined| 
 | JAAS                     | javax.security.auth.kerberos.KerberosKey                            | not yet defined|
 | Apache Http Credentials  | 3 classes implementing Interface org.apache.http.auth.Credentials (1 already PREDEFINED)   | not yet defined|
 | Java net Authenticator   | java.net.PasswordAuthentication                                     | not yet defined|
