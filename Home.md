@@ -58,10 +58,12 @@ Please note that sendCredential methods usually are named: `setUser`, `setUserna
 | Ganymede SSH-2           | ch.ethz.ssh2.Connection                                 | 8.3.16  |
 | Java Simplified Encryption | org.jasypt.encryption.pbe.config.SimpleStringPBEConfig| 8.3.16 |
 | Zip4j                    | net.lingala.zip4j.model.ZipParameters                   | 8.3.16 |
-| Spring Security          | org.sp....security.core.userdetails.UserDetails| 8.3.16 |
+| Spring Security          | org.sp....security.core.userdetails.UserDetails         | 8.3.16 |
 | Spring Security          | org.sp....security.config.annotation.web.configurers.FormLoginConfigurer| 8.3.16 |
 | MongoDB Java client      | com.mongodb.MongoCredential                              | 8.3.16 |
 | MongoDB .NET Driver      | MongoDB.Driver.MongoCredential                           | 8.3.16 |
+| Hazelcast IMDG           | com.hazelcast.config.GroupConfig                         | not yet |
+| Spring JDBC Datasource   | org.springframework.jdbc.datasource.AbstractDriverBasedDataSource | not yet |
 
 **Upside** (not yet implemented)
 
@@ -220,5 +222,8 @@ none
 * Added 4 classes : 2 classes C3P0 + 2 classes MongoCredential (Java and .NET clients)
 
 ## Version 2.9.0 Release Notes
+*  Added 2 classes, for Hazelcast IMDG and from Spring JDBC Datasource
+
+## Version 2.10.0 Release Notes (future)
 * TOBE : add sendCredential methods from JDBC connection pools of JMH benchmark app, mostly in BenchBase.java
 * add OracleDataSource (listed in Upside). Found X times.
