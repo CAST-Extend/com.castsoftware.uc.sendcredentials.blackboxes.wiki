@@ -74,8 +74,8 @@ Please note that sendCredential methods usually are named: `setUser`, `setUserna
 | Oracle DataSource        | oracle.jdbc.pool.OracleDataSource                  | not yet defined|     
 | Oracle Universal Connection Pool for JDBC| oracle.ucp.jdbc.PoolDataSource     | not yet defined|   
 | Oracle Universal Connection Pool for JDBC| oracle.ucp.jdbc.PoolDataSourceImpl | not yet defined|  
-| MySQL DataSource         | com.mysql.cj.jdbc.MysqlDataSource                  | not yet defined|    
-| MySQL DBCP               | ccom.mysql.cj.jdbc.MysqlConnectionPoolDataSource   | not yet defined|   
+| MySQL Connector/J API JDBC| com.mysql.cj.jdbc.MysqlDataSource                  | not yet defined|    
+| MySQL Connector/J APIDBCP | ccom.mysql.cj.jdbc.MysqlConnectionPoolDataSource   | not yet defined|   
 | Apache Tomcat JDBC Pool  | org.apache.tomcat.jdbc.pool.PoolProperties         | not yet defined|  
 | Spring Security oAuth2   | org.springframework.security.oauth2.client.token.grant.password.ResourceOwnerPasswordResourceDetails | not yet defined|
 | Spring Security oAuth2   | org.springframework.security.oauth2.client.resource.BaseOAuth2ProtectedResourceDetails | not yet defined|
