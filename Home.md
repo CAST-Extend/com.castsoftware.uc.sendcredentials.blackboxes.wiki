@@ -98,6 +98,9 @@ Please note that sendCredential methods usually are named: `setUser`, `setUserna
 | MailKit                       | MailKit.Net.Imap.ImapClient                                        | not yet defined|
 | System.Web.Services  | System.Web.Services.Protocols.WebClientProtocol.set_Credentials([System]System.Net.ICredentials)     | not yet defined|
 | System   | System.Net.HttpWebRequest.set_Credentials([System]System.Net.ICredentials)              | not yet defined|
+| Spring Security| org.springframework.security.authentication.UsernamePasswordAuthenticationToken   | not yet defined|
+
+
 [System.Web.Services] 
 
 and more to come as soon as reported by observation in the field and systematic researches
