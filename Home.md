@@ -232,6 +232,3 @@ none
 * Added 10 classes, for Axis 1.x JAXRPC, Apache Tomcat JDBC Pool, OracleDataSource, Spring JDBC Datasource.     
 * Splitted the new comers in separate .blackbox.xml files, to ease the maintainance and the loading validation 
 
-Next :    
-* TOBE : add sendCredential methods from JDBC connection pools of JMH benchmark app, mostly in BenchBase.java
-* add OracleDataSource (listed in Upside). Found X times.
