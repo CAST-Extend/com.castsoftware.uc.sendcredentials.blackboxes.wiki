@@ -63,20 +63,21 @@ Please note that sendCredential methods usually are named: `setUser`, `setUserna
 | MongoDB Java client      | com.mongodb.MongoCredential                              | 8.3.16 |
 | MongoDB .NET Driver      | MongoDB.Driver.MongoCredential                           | 8.3.16 |
 | Hazelcast IMDG           | com.hazelcast.config.GroupConfig                         | not yet |
-| Spring JDBC Datasource   | org.springframework.jdbc.datasource.AbstractDriverBasedDataSource | not yet |
+| Spring JDBC Datasource   | org.springframework.jdbc.datasource.AbstractDriverBasedDataSource + 3| not yet |
+| Apache Tomcat JDBC Pool  | org.apache.tomcat.jdbc.pool.PoolProperties + PoolConfiguration | not yet |  
+| Apache Axis 1.4          | org.apache.axis.client.Call                                    | not yet | 
+| Oracle DataSource        | oracle.jdbc.pool.OracleDataSource + 3 other classes            | not yet | 
 
 **Upside** (not yet implemented)
 
 | Library name             | class package name                        | status                  |
 | -------------------------|:----------------------------------------- |:----------------------- |
 | Alibaba Druid            | com.alibaba.druid.pool.DruidDataSource             | not yet defined|         
-| Vibur                    | org.vibur.dbcp.ViburDBCPDataSource                 | not yet defined|    
-| Oracle DataSource        | oracle.jdbc.pool.OracleDataSource                  | not yet defined|     
+| Vibur                    | org.vibur.dbcp.ViburDBCPDataSource                 | not yet defined|        
 | Oracle Universal Connection Pool for JDBC| oracle.ucp.jdbc.PoolDataSource     | not yet defined|   
 | Oracle Universal Connection Pool for JDBC| oracle.ucp.jdbc.PoolDataSourceImpl | not yet defined|  
 | MySQL Connector/J API JDBC| com.mysql.cj.jdbc.MysqlDataSource                  | not yet defined|    
 | MySQL Connector/J APIDBCP | ccom.mysql.cj.jdbc.MysqlConnectionPoolDataSource   | not yet defined|   
-| Apache Tomcat JDBC Pool  | org.apache.tomcat.jdbc.pool.PoolProperties         | not yet defined|  
 | Spring Security oAuth2   | org.springframework.security.oauth2.client.token.grant.password.ResourceOwnerPasswordResourceDetails | not yet defined|
 | Spring Security oAuth2   | org.springframework.security.oauth2.client.resource.BaseOAuth2ProtectedResourceDetails | not yet defined|
 | Java Security            | javax.security.auth.callback.Callback , PasswordCallback and others | not yet defined|    
@@ -225,8 +226,12 @@ none
 * Added 4 classes : 2 classes C3P0 + 2 classes MongoCredential (Java and .NET clients)
 
 ## Version 2.9.0 Release Notes
-*  Added 2 classes, for Hazelcast IMDG and from Spring JDBC Datasource
+* Added 2 classes, for Hazelcast IMDG and from Spring JDBC Datasource
 
-## Version 2.10.0 Release Notes (future)
+## Version 2.10.0 Release Notes
+* Added 10 classes, for Axis 1.x JAXRPC, Apache Tomcat JDBC Pool, OracleDataSource, Spring JDBC Datasource.     
+* Splitted the new comers in separate .blackbox.xml files, to ease the maintainance and the loading validation 
+
+Next :    
 * TOBE : add sendCredential methods from JDBC connection pools of JMH benchmark app, mostly in BenchBase.java
 * add OracleDataSource (listed in Upside). Found X times.
