@@ -59,13 +59,12 @@ Please note that sendCredential methods usually are named: `setUser`, `setUserna
 | Java Simplified Encryption | org.jasypt.encryption.pbe.config.SimpleStringPBEConfig| 8.3.16 |
 | Zip4j                    | net.lingala.zip4j.model.ZipParameters                   | 8.3.16 |
 | Spring Security          | org.sp....security.core.userdetails.UserDetails         | 8.3.16 |
-| Spring Security          | org.sp....security.config.annotation.web.configurers.
-FormLoginConfigurer| 8.3.16 |
+| Spring Security          | org.sp...sec...config.annot...web.conf...FormLoginConfigurer| 8.3.16 |
 | MongoDB Java client      | com.mongodb.MongoCredential                              | 8.3.16 |
 | MongoDB .NET Driver      | MongoDB.Driver.MongoCredential                           | 8.3.16 |
 | Hazelcast IMDG           | com.hazelcast.config.GroupConfig                         | not yet |
-| Spring JDBC Datasource   | org.springframework.jdbc.datasource.AbstractDriverBasedDataSource + 3| not yet |
-| Apache Tomcat JDBC Pool  | org.apache.tomcat.jdbc.pool.PoolProperties + PoolConfiguration | not yet |  
+| Spring JDBC Datasource   | org.sp...jdbc.datasource.AbstractDriverBasedDataSource + 3| not yet |
+| Apache Tomcat JDBC Pool  | org.apache.tomcat.jdbc.pool.PoolProperties/PoolConfiguration | not yet |  
 | Apache Axis 1.4          | org.apache.axis.client.Call                                    | not yet | 
 | Oracle DataSource        | oracle.jdbc.pool.OracleDataSource + 3 other classes            | not yet | 
 
