@@ -102,8 +102,8 @@ Please note that sendCredential methods usually are named: `setUser`, `setUserna
 | Spring Security| org.springframework.security.authentication.UsernamePasswordAuthenticationToken   | not yet defined|
 | OpenSMPP       | org.smpp.Session & org.smpp.pdu.BindRequest                                       | not yet defined|
 | Java SMPP API  | org.jsmpp.session.SMPPSession                                                     | not yet defined|
+| Mobicents Protocols SMPP |  TBD                                                                    | not yet defined|
 | Other SMPP libraries | see https://mvnrepository.com/search?q=smpp&c=smpp-libraries                | not yet defined|
-| Oracle Database JDBC Java API|oracle.jdbc.pool.OracleOCIConnectionPool                             | not yet defined|
 | Voltage SecureData  | com.voltage.securedata.enterprise.LibraryContext                             | not yet defined|
 
 
