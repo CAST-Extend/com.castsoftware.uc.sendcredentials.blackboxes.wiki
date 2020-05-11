@@ -100,7 +100,8 @@ Please note that sendCredential methods usually are named: `setUser`, `setUserna
 | System.Web.Services  | System.Web.Services.Protocols.WebClientProtocol.set_Credentials([System]System.Net.ICredentials)     | not yet defined|
 | System   | System.Net.HttpWebRequest.set_Credentials([System]System.Net.ICredentials)              | not yet defined|
 | Spring Security| org.springframework.security.authentication.UsernamePasswordAuthenticationToken   | not yet defined|
-
+| OpenSMPP       | org.smpp.Session & org.smpp.pdu.BindRequest                                       | not yet defined|
+| Other SMPP libraries | see https://mvnrepository.com/search?q=smpp&c=smpp-libraries                | not yet defined|
 
 [System.Web.Services] 
 
