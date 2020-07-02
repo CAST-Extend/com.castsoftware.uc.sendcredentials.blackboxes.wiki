@@ -105,7 +105,7 @@ Please note that sendCredential methods usually are named: `setUser`, `setUserna
 | Mobicents Protocols SMPP |  TBD                                                                    | not yet defined|
 | Other SMPP libraries | see https://mvnrepository.com/search?q=smpp&c=smpp-libraries                | not yet defined|
 | Voltage SecureData  | com.voltage.securedata.enterprise.LibraryContext                             | not yet defined|
-
+| Apache MyBatis  | org.apache.ibatis.datasource.pooled.PooledDataSource + unpooled.UnpooledDataSource | not yet defined|
 
 [System.Web.Services] 
 
