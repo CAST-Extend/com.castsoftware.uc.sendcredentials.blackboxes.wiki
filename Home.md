@@ -106,6 +106,8 @@ Please note that sendCredential methods usually are named: `setUser`, `setUserna
 | Other SMPP libraries | see https://mvnrepository.com/search?q=smpp&c=smpp-libraries                | not yet defined|
 | Voltage SecureData  | com.voltage.securedata.enterprise.LibraryContext                             | not yet defined|
 | Apache iBATIS | org.apache.ibatis.datasource.pooled.PooledDataSource + unpooled.UnpooledDataSource | not yet defined|
+| Renci.SshNet  | TBD at https://github.com/sshnet/SSH.NET- 5 apps on AppFinder                      | not yet defined|
+| Tamir.SharpSsh| TBD at https://www.nuget.org/packages/Tamir.SharpSsh.dll/ - 2 apps on AppFinder    | not yet defined|
 
 [System.Web.Services] 
 
