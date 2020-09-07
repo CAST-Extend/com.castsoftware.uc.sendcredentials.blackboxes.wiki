@@ -67,7 +67,13 @@ Please note that sendCredential methods usually are named: `setUser`, `setUserna
 | Apache Tomcat JDBC Pool  | org.apache.tomcat.jdbc.pool.PoolProperties/PoolConfiguration | not yet |  
 | Apache Axis 1.4          | org.apache.axis.client.Call                                    | not yet | 
 | Oracle DataSource        | oracle.jdbc.pool.OracleDataSource + 3 other classes            | not yet | 
-| Trilead SSH-2 for Java   | com.trilead.ssh2.Connection                                    | not yet | 
+| ORION SSH-2 for Java     | com.trilead.ssh2.Connection                                    | not yet | 
+| OpenSMPP                 | org.smpp.Session & org.smpp.pdu.BindRequest                    | not yet |
+| Java SMPP API            | org.jsmpp.session.SMPPSession see javadoc at https://search.maven.org/search?q=g:org.jsmpp| not yet |
+| Voltage SecureData       | com.voltage.securedata.enterprise.LibraryContext               | not yet |
+| Apache iBATIS            | org.apache.ibatis.datasource.pooled.PooledDataSource + unpooled.UnpooledDataSource | not yet |
+| Apache POI               | org.apache.poi.xssf.usermodel.XSSFWorkbook                     | not yet |
+| GWT Http client          | com.google.gwt.http.client.RequestBuilder                      | not yet |                    
 
 **Upside** (not yet implemented)
 
@@ -100,12 +106,8 @@ Please note that sendCredential methods usually are named: `setUser`, `setUserna
 | System.Web.Services  | System.Web.Services.Protocols.WebClientProtocol.set_Credentials([System]System.Net.ICredentials)     | not yet defined|
 | System   | System.Net.HttpWebRequest.set_Credentials([System]System.Net.ICredentials)              | not yet defined|
 | Spring Security| org.springframework.security.authentication.UsernamePasswordAuthenticationToken   | not yet defined|
-| OpenSMPP       | org.smpp.Session & org.smpp.pdu.BindRequest                                       | not yet defined|
-| Java SMPP API  | org.jsmpp.session.SMPPSession see javadoc at https://search.maven.org/search?q=g:org.jsmpp| not yet defined|
 | Mobicents Protocols SMPP |  TBD                                                                    | not yet defined|
 | Other SMPP libraries | see https://mvnrepository.com/search?q=smpp&c=smpp-libraries                | not yet defined|
-| Voltage SecureData  | com.voltage.securedata.enterprise.LibraryContext                             | not yet defined|
-| Apache iBATIS | org.apache.ibatis.datasource.pooled.PooledDataSource + unpooled.UnpooledDataSource | not yet defined|
 | Renci.SshNet  | TBD at https://github.com/sshnet/SSH.NET- 5 apps on AppFinder                      | not yet defined|
 | Tamir.SharpSsh| TBD at https://www.nuget.org/packages/Tamir.SharpSsh.dll/ - 2 apps on AppFinder    | not yet defined|
 
@@ -239,3 +241,8 @@ none
 * Added 10 classes, for Axis 1.x JAXRPC, Apache Tomcat JDBC Pool, OracleDataSource, Spring JDBC Datasource.     
 * Splitted the new comers in separate .blackbox.xml files, to ease the maintainance and the loading validation 
 
+## Version 2.11.0 Release Notes
+*  Fixed the blackbox file names for last 5 blackbox files : this was reported as follow in Security Analyzer log:    
+2020-09-04 20:39:51,137 [1] WARN  The file 'C:\CASTONCAST\RUNNING_FLAT\CastDataStorage\Extensions\com.castsoftware.uc.sendcredentials.blackboxes.2.10.0\configuration\blackboxes\sendcredentials.blackbox2.xml' located in the folder ... **has not a blackbox extension**   
+and same message for sendcredentials.blackbox3.xml and next files. This issue was affection previous release 2.10.0 only, and made this addition inoperative.   
+* Added  blackbox files, for SMPP (2 libraries), Orion SSH-2, Voltage Securedata, Google GWT http.client, Apache iBatis, Apache POI.     
