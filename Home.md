@@ -73,7 +73,8 @@ Please note that sendCredential methods usually are named: `setUser`, `setUserna
 | Voltage SecureData       | com.voltage.securedata.enterprise.LibraryContext               | not yet |
 | Apache iBATIS            | org.apache.ibatis.datasource.pooled.PooledDataSource + unpooled.UnpooledDataSource | not yet |
 | Apache POI               | org.apache.poi.xssf.usermodel.XSSFWorkbook                     | not yet |
-| GWT Http client          | com.google.gwt.http.client.RequestBuilder                      | not yet |                    
+| GWT Http client          | com.google.gwt.http.client.RequestBuilder                      | not yet |     
+| RabbitMQ .Net client     | RabbitMQ.Client.IConnectionFactory                             | not yet |      
 
 **Upside** (not yet implemented)
 
