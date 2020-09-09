@@ -75,6 +75,9 @@ Please note that sendCredential methods usually are named: `setUser`, `setUserna
 | Apache POI               | org.apache.poi.xssf.usermodel.XSSFWorkbook                     | not yet |
 | GWT Http client          | com.google.gwt.http.client.RequestBuilder                      | not yet |     
 | RabbitMQ .Net client     | RabbitMQ.Client.IConnectionFactory                             | not yet |      
+| Apache Commons Net       | org.apache.commons.net.ftp.FTPClient , imap.IMAPClient         | not yet |      
+
+
 
 **Upside** (not yet implemented)
 
@@ -247,3 +250,6 @@ none
 2020-09-04 20:39:51,137 [1] WARN  The file 'C:\CASTONCAST\RUNNING_FLAT\CastDataStorage\Extensions\com.castsoftware.uc.sendcredentials.blackboxes.2.10.0\configuration\blackboxes\sendcredentials.blackbox2.xml' located in the folder ... **has not a blackbox extension**   
 and same message for sendcredentials.blackbox3.xml and next files. This issue was affection previous release 2.10.0 only, and made this addition inoperative.   
 * Added  blackbox files, for SMPP (2 libraries), Orion SSH-2, Voltage Securedata, Google GWT http.client, Apache iBatis, Apache POI.     
+
+## Version 2.12.0 Release Notes
+* Added 2 classes, for org.apache.commons.net.ftp.FTPClient and imap.IMAPClient          
