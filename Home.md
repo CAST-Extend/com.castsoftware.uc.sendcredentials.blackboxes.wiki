@@ -253,3 +253,4 @@ and same message for sendcredentials.blackbox3.xml and next files. This issue wa
 
 ## Version 2.12.0 Release Notes
 * Added 2 classes, for org.apache.commons.net.ftp.FTPClient and imap.IMAPClient          
+* Renamed the library-specific blackbox files, to ease maitainance.   Kept the original one, gathering 10+ libraries, with unchanged name.  
