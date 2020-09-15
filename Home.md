@@ -75,7 +75,9 @@ Please note that sendCredential methods usually are named: `setUser`, `setUserna
 | Apache POI               | org.apache.poi.xssf.usermodel.XSSFWorkbook                     | not yet |
 | GWT Http client          | com.google.gwt.http.client.RequestBuilder                      | not yet |     
 | RabbitMQ .Net client     | RabbitMQ.Client.IConnectionFactory                             | not yet |      
-| Apache Commons Net       | org.apache.commons.net.ftp.FTPClient , imap.IMAPClient         | not yet |      
+| Apache Commons Net       | org.apache.commons.net.ftp.FTPClient , imap.IMAPClient         | not yet |    
+| Apache ActiveMQ™         | org.apache.activemq.ActiveMQConnectionFactory                  | not yet |   
+ 
 
 
 
@@ -254,3 +256,9 @@ and same message for sendcredentials.blackbox3.xml and next files. This issue wa
 ## Version 2.12.0 Release Notes
 * Added 2 classes, for org.apache.commons.net.ftp.FTPClient and imap.IMAPClient          
 * Renamed the library-specific blackbox files, to ease maitainance.   Kept the original one, gathering 10+ libraries, with unchanged name.  
+
+## Version 2.13.0 Release Notes
+* Added 1 classe, for Apache ActiveMQ™.   
+
+## Version 2.14.0 Release Notes
+* @SMT : type here the new library(ies) supported for sendCredential methods
