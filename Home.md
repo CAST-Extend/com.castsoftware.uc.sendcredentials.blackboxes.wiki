@@ -258,7 +258,10 @@ and same message for sendcredentials.blackbox3.xml and next files. This issue wa
 * Renamed the library-specific blackbox files, to ease maitainance.   Kept the original one, gathering 10+ libraries, with unchanged name.  
 
 ## Version 2.13.0 Release Notes
-* Added 1 classe, for Apache ActiveMQ™.   
+* Added 1 class, for Apache ActiveMQ™.   
 
 ## Version 2.14.0 Release Notes
+*  Added 1 class, for Java CIFS Client Library
+
+## Version 2.15.0 Release Notes
 * @SMT : type here the new library(ies) supported for sendCredential methods
