@@ -116,6 +116,10 @@ Please note that sendCredential methods usually are named: `setUser`, `setUserna
 | Other SMPP libraries | see https://mvnrepository.com/search?q=smpp&c=smpp-libraries                | not yet defined|
 | Renci.SshNet  | TBD at https://github.com/sshnet/SSH.NET- 5 apps on AppFinder                      | not yet defined|
 | Tamir.SharpSsh| TBD at https://www.nuget.org/packages/Tamir.SharpSsh.dll/ - 2 apps on AppFinder    | not yet defined|
+| Apache Mina SSHD | org.apache.sshd.client.SshClient - 1 app on AppFinder                           | not yet defined|
+| Apache Derby     | org.apache.derby.jdbc.EmbeddedDataSource; EmbeddedSimpleDataSource              | not yet defined|
+| SQLite JDBC      | org.sqlite.SQLiteDataSource                                                     | not yet defined|
+
 
 [System.Web.Services] 
 
