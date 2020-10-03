@@ -77,7 +77,7 @@ Please note that sendCredential methods usually are named: `setUser`, `setUserna
 | RabbitMQ .Net client     | RabbitMQ.Client.IConnectionFactory                             | not yet |      
 | Apache Commons Net       | org.apache.commons.net.ftp.FTPClient , imap.IMAPClient         | not yet |    
 | Apache ActiveMQ™         | org.apache.activemq.ActiveMQConnectionFactory                  | not yet |   
- 
+| Java CIFS Client Library | jcifs.smb.NtlmPasswordAuthentication                           | not yet |  
 
 
 
