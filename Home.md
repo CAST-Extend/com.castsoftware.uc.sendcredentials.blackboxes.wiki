@@ -78,7 +78,7 @@ Please note that sendCredential methods usually are named: `setUser`, `setUserna
 | Apache Commons Net       | org.apache.commons.net.ftp.FTPClient , imap.IMAPClient         | not yet |    
 | Apache ActiveMQ™         | org.apache.activemq.ActiveMQConnectionFactory                  | not yet |   
 | Java CIFS Client Library | jcifs.smb.NtlmPasswordAuthentication                           | not yet |  
-
+| kevinsawicki/http-request| com.github.kevinsawicki.http.HttpRequest                       | not yet |  
 
 
 **Upside** (not yet implemented)
