@@ -62,10 +62,10 @@ Please note that sendCredential methods usually are named: `setUser`, `setUserna
 | Spring Security          | org.sp...sec...config.annot...web.conf...FormLoginConfigurer| 8.3.16 |
 | MongoDB Java client      | com.mongodb.MongoCredential                              | 8.3.16 |
 | MongoDB .NET Driver      | MongoDB.Driver.MongoCredential                           | 8.3.16 |
-| Hazelcast IMDG           | com.hazelcast.config.GroupConfig                         | not yet |
-| Spring JDBC Datasource   | org.sp...jdbc.datasource.AbstractDriverBasedDataSource + 3| not yet |
-| Apache Tomcat JDBC Pool  | org.apache.tomcat.jdbc.pool.PoolProperties/PoolConfiguration | not yet |  
-| Apache Axis 1.4          | org.apache.axis.client.Call                                    | not yet | 
+| Hazelcast IMDG           | com.hazelcast.config.GroupConfig                               | not yet |
+| Spring JDBC Datasource   | org.sp...jdbc.datasource.AbstractDriverBasedDataSource + 3     | not yet |
+| Apache Tomcat JDBC Pool  | org.apache.tomcat.jdbc.pool.PoolProperties/PoolConfiguration   | not yet |  
+| Apache Axis 1.x          | org.apache.axis.client.Call , org.apache.axis.client.Stub      | not yet | 
 | Oracle DataSource        | oracle.jdbc.pool.OracleDataSource + 3 other classes            | not yet | 
 | ORION SSH-2 for Java     | com.trilead.ssh2.Connection                                    | not yet | 
 | OpenSMPP                 | org.smpp.Session & org.smpp.pdu.BindRequest                    | not yet |
@@ -75,11 +75,11 @@ Please note that sendCredential methods usually are named: `setUser`, `setUserna
 | Apache POI               | org.apache.poi.xssf.usermodel.XSSFWorkbook                     | not yet |
 | GWT Http client          | com.google.gwt.http.client.RequestBuilder                      | not yet |     
 | RabbitMQ .Net client     | RabbitMQ.Client.IConnectionFactory                             | not yet |      
-| Apache Commons Net       | org.apache.commons.net.ftp.FTPClient , imap.IMAPClient         | not yet |    
+| Apache Commons Net       | org.apache.commons.net.ftp.FTPClient, imap.IMAPClient          | not yet |    
 | Apache ActiveMQ™         | org.apache.activemq.ActiveMQConnectionFactory                  | not yet |   
 | Java CIFS Client Library | jcifs.smb.NtlmPasswordAuthentication                           | not yet |  
 | kevinsawicki/http-request| com.github.kevinsawicki.http.HttpRequest                       | not yet |  
-
+| edtFTPj                  | com.enterprisedt.net.ftp.FileTransferClient, FileTransferClientInterface | not yet |  
 
 **Upside** (not yet implemented)
 
@@ -268,4 +268,4 @@ and same message for sendcredentials.blackbox3.xml and next files. This issue wa
 *  Added 1 class, for Java CIFS Client Library
 
 ## Version 2.15.0 Release Notes
-* @SMT : type here the new library(ies) supported for sendCredential methods
+* Added 3 classes, com.enterprisedt.net.ftp.FileTransferClient, com.enterprisedt.net.ftp.FileTransferClientInterface, org.apache.axis.client.Stub
