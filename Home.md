@@ -80,6 +80,8 @@ Please note that sendCredential methods usually are named: `setUser`, `setUserna
 | Java CIFS Client Library | jcifs.smb.NtlmPasswordAuthentication                           | not yet |  
 | kevinsawicki/http-request| com.github.kevinsawicki.http.HttpRequest                       | not yet |  
 | edtFTPj                  | com.enterprisedt.net.ftp.FileTransferClient, FileTransferClientInterface | not yet |  
+| .Net WCF                 | System.ServiceModel.Security.UserNamePasswordClientCredential  | not yet |  
+
 
 **Upside** (not yet implemented)
 
@@ -269,3 +271,6 @@ and same message for sendcredentials.blackbox3.xml and next files. This issue wa
 
 ## Version 2.15.0 Release Notes
 * Added 3 classes, com.enterprisedt.net.ftp.FileTransferClient, com.enterprisedt.net.ftp.FileTransferClientInterface, org.apache.axis.client.Stub
+
+## Version 2.16.0 Release Notes
+* Added 1 classe for .Net : System.ServiceModel.Security.UserNamePasswordClientCredential
