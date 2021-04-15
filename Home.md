@@ -121,6 +121,7 @@ Please note that sendCredential methods usually are named: `setUser`, `setUserna
 | Apache Mina SSHD | org.apache.sshd.client.SshClient - 1 app on AppFinder                           | not yet defined|
 | Apache Derby     | org.apache.derby.jdbc.EmbeddedDataSource; EmbeddedSimpleDataSource              | not yet defined|
 | SQLite JDBC      | org.sqlite.SQLiteDataSource                                                     | not yet defined|
+| Paypal API     |   com.paypal.core.credential.CertificateCredential + siblings                     | not yet defined|
 
 
 [System.Web.Services] 
