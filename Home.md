@@ -81,7 +81,7 @@ Please note that sendCredential methods usually are named: `setUser`, `setUserna
 | kevinsawicki/http-request| com.github.kevinsawicki.http.HttpRequest                       | not yet |  
 | edtFTPj                  | com.enterprisedt.net.ftp.FileTransferClient, FileTransferClientInterface | not yet |  
 | .Net WCF                 | System.ServiceModel.Security.UserNamePasswordClientCredential  | not yet |  
-
+| Paypal Java SDK          | com.paypal.core.credential.CertificateCredential + siblings    | not yet |
 
 **Upside** (not yet implemented)
 
@@ -121,7 +121,7 @@ Please note that sendCredential methods usually are named: `setUser`, `setUserna
 | Apache Mina SSHD | org.apache.sshd.client.SshClient - 1 app on AppFinder                           | not yet defined|
 | Apache Derby     | org.apache.derby.jdbc.EmbeddedDataSource; EmbeddedSimpleDataSource              | not yet defined|
 | SQLite JDBC      | org.sqlite.SQLiteDataSource                                                     | not yet defined|
-| Paypal API     |   com.paypal.core.credential.CertificateCredential + siblings                     | not yet defined|
+
 
 
 [System.Web.Services] 
@@ -275,3 +275,6 @@ and same message for sendcredentials.blackbox3.xml and next files. This issue wa
 
 ## Version 2.16.0 Release Notes
 * Added 1 classe for .Net : System.ServiceModel.Security.UserNamePasswordClientCredential
+
+## Version 2.17.0 Release Notes
+* Added 2 classe for PayPal Java SDK
