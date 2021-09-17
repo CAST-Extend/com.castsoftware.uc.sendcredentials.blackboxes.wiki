@@ -62,26 +62,27 @@ Please note that sendCredential methods usually are named: `setUser`, `setUserna
 | Spring Security          | org.sp...sec...config.annot...web.conf...FormLoginConfigurer| 8.3.16 |
 | MongoDB Java client      | com.mongodb.MongoCredential                              | 8.3.16 |
 | MongoDB .NET Driver      | MongoDB.Driver.MongoCredential                           | 8.3.16 |
-| Hazelcast IMDG           | com.hazelcast.config.GroupConfig                               | not yet |
-| Spring JDBC Datasource   | org.sp...jdbc.datasource.AbstractDriverBasedDataSource + 3     | not yet |
-| Apache Tomcat JDBC Pool  | org.apache.tomcat.jdbc.pool.PoolProperties/PoolConfiguration   | not yet |  
-| Apache Axis 1.x          | org.apache.axis.client.Call , org.apache.axis.client.Stub      | not yet | 
-| Oracle DataSource        | oracle.jdbc.pool.OracleDataSource + 3 other classes            | not yet | 
-| ORION SSH-2 for Java     | com.trilead.ssh2.Connection                                    | not yet | 
-| OpenSMPP                 | org.smpp.Session & org.smpp.pdu.BindRequest                    | not yet |
-| Java SMPP API            | org.jsmpp.session.SMPPSession see javadoc at https://search.maven.org/search?q=g:org.jsmpp| not yet |
-| Voltage SecureData       | com.voltage.securedata.enterprise.LibraryContext               | not yet |
-| Apache iBATIS            | org.apache.ibatis.datasource.pooled.PooledDataSource + unpooled.UnpooledDataSource | not yet |
-| Apache POI               | org.apache.poi.xssf.usermodel.XSSFWorkbook                     | not yet |
-| GWT Http client          | com.google.gwt.http.client.RequestBuilder                      | not yet |     
-| RabbitMQ .Net client     | RabbitMQ.Client.IConnectionFactory                             | not yet |      
-| Apache Commons Net       | org.apache.commons.net.ftp.FTPClient, imap.IMAPClient          | not yet |    
-| Apache ActiveMQ™         | org.apache.activemq.ActiveMQConnectionFactory                  | not yet |   
-| Java CIFS Client Library | jcifs.smb.NtlmPasswordAuthentication                           | not yet |  
-| kevinsawicki/http-request| com.github.kevinsawicki.http.HttpRequest                       | not yet |  
-| edtFTPj                  | com.enterprisedt.net.ftp.FileTransferClient, FileTransferClientInterface | not yet |  
-| .Net WCF                 | System.ServiceModel.Security.UserNamePasswordClientCredential  | not yet |  
-| Paypal Java SDK          | com.paypal.core.credential.CertificateCredential + siblings    | not yet |
+| Hazelcast IMDG           | com.hazelcast.config.GroupConfig                               | 8.3.38 |
+| Spring JDBC Datasource   | org.sp...jdbc.datasource.AbstractDriverBasedDataSource + 3     | 8.3.38 |
+| Apache Tomcat JDBC Pool  | org.apache.tomcat.jdbc.pool.PoolProperties/PoolConfiguration   | 8.3.38 |  
+| Apache Tomcat JDBC Pool  | org.apache.tomcat.jdbc.pool.PoolProperties/PoolConfiguration   | 8.3.38 |  
+| Apache Axis 1.x          | org.apache.axis.client.Call , org.apache.axis.client.Stub      | 8.3.38  | 
+| Oracle DataSource        | oracle.jdbc.pool.OracleDataSource + 3 other classes            | 8.3.38  | 
+| ORION SSH-2 for Java     | com.trilead.ssh2.Connection                                    | 8.3.38  | 
+| OpenSMPP                 | org.smpp.Session & org.smpp.pdu.BindRequest                    | 8.3.38  |
+| Java SMPP API            | org.jsmpp.session.SMPPSession see javadoc at https://search.maven.org/search?q=g:org.jsmpp| 8.3.38  |
+| Voltage SecureData       | com.voltage.securedata.enterprise.LibraryContext               | 8.3.38  |
+| Apache iBATIS            | org.apache.ibatis.datasource.pooled.PooledDataSource + unpooled.UnpooledDataSource | 8.3.38  |
+| Apache POI               | org.apache.poi.xssf.usermodel.XSSFWorkbook                     | 8.3.38  |
+| GWT Http client          | com.google.gwt.http.client.RequestBuilder                      | 8.3.38  |     
+| RabbitMQ .Net client     | RabbitMQ.Client.IConnectionFactory                             | 8.3.38  |      
+| Apache Commons Net       | org.apache.commons.net.ftp.FTPClient, imap.IMAPClient          | 8.3.38  |    
+| Apache ActiveMQ™         | org.apache.activemq.ActiveMQConnectionFactory                  | 8.3.38  |   
+| Java CIFS Client Library | jcifs.smb.NtlmPasswordAuthentication                           | 8.3.38  |  
+| kevinsawicki/http-request| com.github.kevinsawicki.http.HttpRequest                       | 8.3.38  |  
+| edtFTPj                  | com.enterprisedt.net.ftp.FileTransferClient, FileTransferClientInterface | 8.3.38  |  
+| .Net WCF                 | System.ServiceModel.Security.UserNamePasswordClientCredential  | 8.3.38  |  
+| Paypal Java SDK          | com.paypal.core.credential.CertificateCredential + siblings    | 8.3.38  |
 
 **Upside** (not yet implemented)
 
