@@ -24,12 +24,13 @@ This extension provides a blackbox file defining additional `sendCredential meth
 
 <a name="situation"></a>
 # In what situation should you install this extension?
-When your JEE application uses some unsupported DBCP, JDBC or other libraries having sendCredendial methods, and you want to enable User input check Data flow analyzer with accurate results for the rule **CWE-798: Use of hard-coded credentials**.
+When you are running AIP 8.3.x, x < 38 and your JEE or .NET application uses some unsupported DBCP, JDBC or other libraries having sendCredendial methods, and you want to enable User input check Data flow analyzer with accurate results for the rule **CWE-798: Use of hard-coded credentials**.
+For AIP 8.3.38 and above, this custom extension is not required anymore since all definitions have been integrated in AIP predefined methods.  
 
 How can one notice such a configuration is required ?
 When a `sendCredential method` is listed in the SecurityAnalyzer.log after the message :    
 **`2018-11-17 11:14:52,870 WARN  SecurityAnalyzer.BlackboxDynamic BlackboxInputsAndTargets Method without implementation:`**    
-Please note that sendCredential methods usually are named: `setUser`, `setUsername`, `setPassword` but also `getConnection`, ...    
+Please note that sendCredential methods are usually named: `setUser`, `setUsername`, `setPassword` but also `getConnection`, ...    
 
 **List of supported libraries and classes** (partial support) for the last release :    
 
