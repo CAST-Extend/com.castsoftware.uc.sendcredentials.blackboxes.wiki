@@ -124,6 +124,8 @@ Please note that sendCredential methods are usually named: `setUser`, `setUserna
 | Apache Derby     | org.apache.derby.jdbc.EmbeddedDataSource; EmbeddedSimpleDataSource              | not yet defined|
 | SQLite JDBC      | org.sqlite.SQLiteDataSource                                                     | not yet defined|
 | JSCAPE FTPS      | com.jscape.inet.sftp.Sftp.SshParameters (p2 and p3)                             | not yet defined|
+| Twilio SendGrid | TwilioEmailClient                                                                | not yet defined|
+
 
 
 [System.Web.Services] 
