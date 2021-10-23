@@ -84,6 +84,8 @@ Please note that sendCredential methods are usually named: `setUser`, `setUserna
 | edtFTPj                  | com.enterprisedt.net.ftp.FileTransferClient, FileTransferClientInterface | 8.3.38  |  
 | .Net WCF                 | System.ServiceModel.Security.UserNamePasswordClientCredential  | 8.3.38  |  
 | Paypal Java SDK          | com.paypal.core.credential.CertificateCredential + siblings    | 8.3.38  |
+| Crystal Decisions        | CrystalDecisions.CrystalReports.Engine.ReportDocument          | not yet |
+
 
 **Upside** (not yet implemented)
 
@@ -125,8 +127,6 @@ Please note that sendCredential methods are usually named: `setUser`, `setUserna
 | SQLite JDBC      | org.sqlite.SQLiteDataSource                                                     | not yet defined|
 | JSCAPE FTPS      | com.jscape.inet.sftp.Sftp.SshParameters (p2 and p3)                             | not yet defined|
 | Twilio SendGrid | TwilioEmailClient                                                                | not yet defined|
-
-
 
 [System.Web.Services] 
 
@@ -281,4 +281,7 @@ and same message for sendcredentials.blackbox3.xml and next files. This issue wa
 * Added 1 classe for .Net : System.ServiceModel.Security.UserNamePasswordClientCredential
 
 ## Version 2.17.0 Release Notes
-* Added 2 classe for PayPal Java SDK
+* Added 2 classes for PayPal Java SDK
+
+## Version 2.17.0 Release Notes
+* Added 1 classe for CrystalDecisions.CrystalReports.Engine.ReportDocument (.Net)
