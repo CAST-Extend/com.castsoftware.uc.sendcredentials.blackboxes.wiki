@@ -85,7 +85,10 @@ Please note that sendCredential methods are usually named: `setUser`, `setUserna
 | .Net WCF                 | System.ServiceModel.Security.UserNamePasswordClientCredential  | 8.3.38  |  
 | Paypal Java SDK          | com.paypal.core.credential.CertificateCredential + siblings    | 8.3.38  |
 | Crystal Decisions        | CrystalDecisions.CrystalReports.Engine.ReportDocument          | not yet |
-
+| SQLServer SDK            | Microsoft.SqlServer.ReportingServices2010                      | not yet |
+| IBM Data Server Driver for JDBC and SQLJ extensions to JDBC | com.ibm.db2.jdbc.app.DB2ConnectionPool | not yet |
+| IBM Data Server Driver for JDBC and SQLJ extensions to JDBC | com.ibm.db2.jdbc.app.DB2GenericDataSource | not yet |
+| IBM i Access Client Solutions | com.ibm.as400.access.AS400JDBCDataSource | not yet |
 
 **Upside** (not yet implemented)
 
@@ -283,5 +286,8 @@ and same message for sendcredentials.blackbox3.xml and next files. This issue wa
 ## Version 2.17.0 Release Notes
 * Added 2 classes for PayPal Java SDK
 
-## Version 2.17.0 Release Notes
+## Version 2.18.0 Release Notes
 * Added 1 classe for CrystalDecisions.CrystalReports.Engine.ReportDocument (.Net)
+
+## Version 2.19.0 Release Notes
+* Added 4 classes for SQLServer SDK, IBM Db2 JDBC (2) and AS400JDBCDataSource 
