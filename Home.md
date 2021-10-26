@@ -103,7 +103,7 @@ Please note that sendCredential methods are usually named: `setUser`, `setUserna
 | Spring Security oAuth2   | org.springframework.security.oauth2.client.token.grant.password.ResourceOwnerPasswordResourceDetails | not yet defined|
 | Spring Security oAuth2   | org.springframework.security.oauth2.client.resource.BaseOAuth2ProtectedResourceDetails | not yet defined|
 | Java Security            | javax.security.auth.callback.Callback , PasswordCallback and others | not yet defined|    
-| Apache HttpClient        | org.apache.http.auth.UsernamePasswordCredentials                    | not yet defined| 
+| Jboss Security           | org.jboss.security.SecurityAssociation                              | not yet defined| 
 | SshTools Java client     | com.sshtools.j2ssh.SshClient  - authPassword("username", "password")| not yet defined| 
 | Maverick Legacy Client   | com.maverick.ssh.SshAuthentication (Interface) , Ssh2Client...      | not yet defined| 
 | SSHv2 library for Java   | net.schmizz.sshj.SSHClient                                          | not yet defined| 
