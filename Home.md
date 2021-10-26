@@ -89,6 +89,11 @@ Please note that sendCredential methods are usually named: `setUser`, `setUserna
 | IBM Data Server Driver for JDBC and SQLJ extensions to JDBC | com.ibm.db2.jdbc.app.DB2ConnectionPool | not yet |
 | IBM Data Server Driver for JDBC and SQLJ extensions to JDBC | com.ibm.db2.jdbc.app.DB2GenericDataSource | not yet |
 | IBM i Access Client Solutions | com.ibm.as400.access.AS400JDBCDataSource | not yet |
+| Renci.SshNet                  | Renci.SshNet.SshClient                   | not yet |
+| iBatis v1,X, v2.x             | com.ibatis.common.jdbc.SimpleDataSource  | not yet |
+| javax.sql                     | javax.sql.ConnectionPoolDataSource + javax.sql.XADataSource | not yet |
+| JBoss Security                | org.jboss.security.SecurityAssociation    | not yet |
+| DME - DIRECT MESSAGING ENGINE | com.att.aft.dme2.api.DME2Client           | not yet |
 
 **Upside** (not yet implemented)
 
@@ -103,7 +108,6 @@ Please note that sendCredential methods are usually named: `setUser`, `setUserna
 | Spring Security oAuth2   | org.springframework.security.oauth2.client.token.grant.password.ResourceOwnerPasswordResourceDetails | not yet defined|
 | Spring Security oAuth2   | org.springframework.security.oauth2.client.resource.BaseOAuth2ProtectedResourceDetails | not yet defined|
 | Java Security            | javax.security.auth.callback.Callback , PasswordCallback and others | not yet defined|    
-| Jboss Security           | org.jboss.security.SecurityAssociation                              | not yet defined| 
 | SshTools Java client     | com.sshtools.j2ssh.SshClient  - authPassword("username", "password")| not yet defined| 
 | Maverick Legacy Client   | com.maverick.ssh.SshAuthentication (Interface) , Ssh2Client...      | not yet defined| 
 | SSHv2 library for Java   | net.schmizz.sshj.SSHClient                                          | not yet defined| 
@@ -123,7 +127,6 @@ Please note that sendCredential methods are usually named: `setUser`, `setUserna
 | Spring Security| org.springframework.security.authentication.UsernamePasswordAuthenticationToken   | not yet defined|
 | Mobicents Protocols SMPP |  TBD                                                                    | not yet defined|
 | Other SMPP libraries | see https://mvnrepository.com/search?q=smpp&c=smpp-libraries                | not yet defined|
-| Renci.SshNet  | TBD at https://github.com/sshnet/SSH.NET- 5 apps on AppFinder                      | not yet defined|
 | Tamir.SharpSsh| TBD at https://www.nuget.org/packages/Tamir.SharpSsh.dll/ - 2 apps on AppFinder    | not yet defined|
 | Apache Mina SSHD | org.apache.sshd.client.SshClient - 1 app on AppFinder                           | not yet defined|
 | Apache Derby     | org.apache.derby.jdbc.EmbeddedDataSource; EmbeddedSimpleDataSource              | not yet defined|
