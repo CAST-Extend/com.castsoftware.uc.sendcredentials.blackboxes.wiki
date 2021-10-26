@@ -136,8 +136,8 @@ Please note that sendCredential methods are usually named: `setUser`, `setUserna
 | Twilio SendGrid  | TwilioEmailClient                                                               | not yet defined|
 | Azure SDK for .NET | Microsoft.Rest.BasicAuthenticationCredentials                                 | not yet defined|
 | List of JDBC drivers | See https://www.soapui.org/docs/jdbc/reference/jdbc-drivers/                | not yet defined|
-
-[System.Web.Services] 
+| List of JDBC drivers | See http://www.java2s.com/Tutorial/Java/0340__Database/AListofJDBCDriversconnectionstringdrivername.htm | not yet defined|
+| List of JDBC vendors | See https://www.oracle.com/java/technologies/industry-support.html          | not yet defined|
 
 and more to come as soon as reported by observation in the field and systematic researches
 
