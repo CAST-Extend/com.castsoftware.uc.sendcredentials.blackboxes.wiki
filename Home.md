@@ -140,6 +140,8 @@ Please note that sendCredential methods are usually named: `setUser`, `setUserna
 | List of JDBC vendors | See https://www.oracle.com/java/technologies/industry-support.html          | not yet defined|
 | BEA Jolt          | bea.jolt.pool.UserInfo                                                         | not yet defined|
 | IBM Informix JDBC | com.informix.jdbcx.IfxConnectionPoolDataSource & IfxCoreDataSource             | not yet defined|
+| NCR Teradata JDBC | com.ncr.teradata.TeraDataSource & ConnectionPoolDataSource                     | not yet defined|
+
 
 and more to come as soon as reported by observation in the field and systematic researches
 
