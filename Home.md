@@ -142,6 +142,7 @@ Please note that sendCredential methods are usually named: `setUser`, `setUserna
 | IBM Informix JDBC | com.informix.jdbcx.IfxConnectionPoolDataSource & IfxCoreDataSource             | not yet defined|
 | NCR Teradata JDBC | com.ncr.teradata.TeraDataSource & ConnectionPoolDataSource                     | not yet defined|
 | TIBCO JMS         | com.tibco.tibjms.TibjmsConnectionFactory, TibjmsQueueConnectionFactory & TibjmsTopicConnectionFactory | not yet defined|
+| Jetty             | org.mortbay.jetty.security.SslSocketConnector , Password, ...                  | not yet defined|
 
 
 and more to come as soon as reported by observation in the field and systematic researches
