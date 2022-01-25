@@ -143,6 +143,8 @@ Please note that sendCredential methods are usually named: `setUser`, `setUserna
 | NCR Teradata JDBC | com.ncr.teradata.TeraDataSource & ConnectionPoolDataSource                     | not yet defined|
 | TIBCO JMS         | com.tibco.tibjms.TibjmsConnectionFactory, TibjmsQueueConnectionFactory & TibjmsTopicConnectionFactory | not yet defined|
 | Jetty             | org.mortbay.jetty.security.SslSocketConnector , Password, ...                  | not yet defined|
+| Apache Commons Email | org.apache.commons.mail.MultiPartEmail, HtmlEmail, ImageHtmlEmail           | not yet defined|
+
 
 
 and more to come as soon as reported by observation in the field and systematic researches
