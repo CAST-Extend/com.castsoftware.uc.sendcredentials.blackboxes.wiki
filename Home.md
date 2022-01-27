@@ -307,5 +307,5 @@ and same message for sendcredentials.blackbox3.xml and next files. This issue wa
 * Added 9 classes for SQLServer SDK, IBM Db2 JDBC (2), AS400JDBCDataSource, Renci.SshNet.SshClient, iBatis, javax.sql, JBoss Security and DME2Client.  
 
 ## Version 2.19.1 Release Notes
-* Fixed 5 files out of the 28 delivered : they were not loading fine, and it was reported as:   
-`WARN  The file '..../com.castsoftware.uc.sendcredentials.blackboxes.2.19.0\configuration\blackboxes\sendcredentials.com.IBM.Db2.XXX.xml' located in the folder 'C:/CARL/carl_windows_2.0.0.20220103/extensions/com.castsoftware.uc.sendcredentials.blackboxes.2.19.0\configuration\blackboxes' has not a blackbox extension`
+* Fixed 5 files extensions (out of the 28 delivered) : they were not loading fine, and it was reported as:   
+`WARN  The file '###/com.castsoftware.uc.sendcredentials.blackboxes.2.19.0\configuration\blackboxes\sendcredentials.com.IBM.Db2.XXX.xml' located in the folder '###/com.castsoftware.uc.sendcredentials.blackboxes.2.19.0\configuration\blackboxes' has not a blackbox extension`
