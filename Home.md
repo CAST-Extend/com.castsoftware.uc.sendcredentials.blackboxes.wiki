@@ -95,6 +95,8 @@ Please note that sendCredential methods are usually named: `setUser`, `setUserna
 | javax.sql                     | javax.sql.ConnectionPoolDataSource + javax.sql.XADataSource | not yet |
 | JBoss Security                | org.jboss.security.SecurityAssociation    | not yet |
 | DME - DIRECT MESSAGING ENGINE | com.att.aft.dme2.api.DME2Client           | not yet |
+| H2 JDBC DataSource            | org.h2.jdbcx.JdbcDataSource               | not yet |
+
 
 **Upside** (not yet implemented)
 
