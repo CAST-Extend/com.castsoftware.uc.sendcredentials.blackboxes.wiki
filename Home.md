@@ -96,7 +96,7 @@ Please note that sendCredential methods are usually named: `setUser`, `setUserna
 | JBoss Security                | org.jboss.security.SecurityAssociation    | not yet |
 | DME - DIRECT MESSAGING ENGINE | com.att.aft.dme2.api.DME2Client           | not yet |
 | H2 JDBC DataSource            | org.h2.jdbcx.JdbcDataSource               | not yet |
-
+| AWS SDK for Java v1 and v2    | com.amazonaws.auth.BasicAWSCredentials software.amazon.awssdk.auth.credentials.AwsBasicCredentials| not yet |
 
 **Upside** (not yet implemented)
 
@@ -312,3 +312,6 @@ and same message for sendcredentials.blackbox3.xml and next files. This issue wa
 ## Version 2.19.1 Release Notes
 * Fixed 5 files extensions (out of the 28 delivered) : they were not loading fine, and it was reported as:   
 `WARN  The file '###/com.castsoftware.uc.sendcredentials.blackboxes.2.19.0\configuration\blackboxes\sendcredentials.com.IBM.Db2.XXX.xml' located in the folder '###/com.castsoftware.uc.sendcredentials.blackboxes.2.19.0\configuration\blackboxes' has not a blackbox extension`
+
+## Version 2.20.0 Release Notes
+* Added 5 classes for H2 JDBC DataSource and AWS SDK for Java v1 and v2
