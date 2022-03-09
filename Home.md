@@ -97,6 +97,8 @@ Please note that sendCredential methods are usually named: `setUser`, `setUserna
 | DME - DIRECT MESSAGING ENGINE | com.att.aft.dme2.api.DME2Client           | not yet |
 | H2 JDBC DataSource            | org.h2.jdbcx.JdbcDataSource               | not yet |
 | AWS SDK for Java v1 and v2    | com.amazonaws.auth.BasicAWSCredentials software.amazon.awssdk.auth.credentials.AwsBasicCredentials| not yet |
+| Yodlee Java SDK               | com.yodlee.soap.ext.login.CobrandPasswordCredentials, PasswordCredentials  | not yet |
+
 
 **Upside** (not yet implemented)
 
@@ -148,7 +150,6 @@ Please note that sendCredential methods are usually named: `setUser`, `setUserna
 | Apache Commons Email | org.apache.commons.mail.MultiPartEmail, HtmlEmail, ImageHtmlEmail           | not yet defined|
 | Jcabi-ssh        |  com.jcabi.ssh.SSH                                                              | not yet defined|
 | Jcraft Sftp      |  com.jcraft.jsch.ChannelSftp                                                    | not yet defined|
-
 
 and more to come as soon as reported by observation in the field and systematic researches
 
