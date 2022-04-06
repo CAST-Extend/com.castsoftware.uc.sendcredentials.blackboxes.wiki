@@ -98,7 +98,7 @@ Please note that sendCredential methods are usually named: `setUser`, `setUserna
 | H2 JDBC DataSource            | org.h2.jdbcx.JdbcDataSource               | not yet |
 | AWS SDK for Java v1 and v2    | com.amazonaws.auth.BasicAWSCredentials software.amazon.awssdk.auth.credentials.AwsBasicCredentials| not yet |
 | Yodlee Java SDK               | com.yodlee.soap.ext.login.CobrandPasswordCredentials, PasswordCredentials  | not yet |
-
+| Smack SMMP client             | org.jivesoftware.smack.XMPPConnection + 3 other classes  | not yet |
 
 **Upside** (not yet implemented)
 
@@ -132,6 +132,7 @@ Please note that sendCredential methods are usually named: `setUser`, `setUserna
 | Spring Security| org.springframework.security.authentication.UsernamePasswordAuthenticationToken   | not yet defined|
 | Mobicents Protocols SMPP |  TBD                                                                    | not yet defined|
 | Other SMPP libraries | see https://mvnrepository.com/search?q=smpp&c=smpp-libraries                | not yet defined|
+| Other SMPP libraries | see https://github.com/topics/xmpp-client-library                           | not yet defined|
 | Tamir.SharpSsh| TBD at https://www.nuget.org/packages/Tamir.SharpSsh.dll/ - 2 apps on AppFinder    | not yet defined|
 | Apache Mina SSHD | org.apache.sshd.client.SshClient - 1 app on AppFinder                           | not yet defined|
 | Apache Derby     | org.apache.derby.jdbc.EmbeddedDataSource; EmbeddedSimpleDataSource              | not yet defined|
