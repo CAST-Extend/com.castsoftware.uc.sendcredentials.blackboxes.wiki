@@ -99,6 +99,7 @@ Please note that sendCredential methods are usually named: `setUser`, `setUserna
 | AWS SDK for Java v1 and v2    | com.amazonaws.auth.BasicAWSCredentials software.amazon.awssdk.auth.credentials.AwsBasicCredentials| not yet |
 | Yodlee Java SDK               | com.yodlee.soap.ext.login.CobrandPasswordCredentials, PasswordCredentials  | not yet |
 | Smack SMMP client             | org.jivesoftware.smack.XMPPConnection + 3 other classes  | not yet |
+| DataStax Java driver for Apache Cassandra®| com.datastax.oss.driver.api.core.session.SessionBuilder  | not yet |
 
 **Upside** (not yet implemented)
 
@@ -319,3 +320,6 @@ and same message for sendcredentials.blackbox3.xml and next files. This issue wa
 
 ## Version 2.20.0 Release Notes
 * Added 5 classes for H2 JDBC DataSource and AWS SDK for Java v1 and v2
+
+## Version 2.21.0 Release Notes
+* Added 3 classes for Yodlee Java SDK, Smack SMMP client, and DataStax Java driver for Apache Cassandra®    
