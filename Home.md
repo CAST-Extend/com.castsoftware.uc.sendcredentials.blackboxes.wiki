@@ -322,4 +322,4 @@ and same message for sendcredentials.blackbox3.xml and next files. This issue wa
 * Added 5 classes for H2 JDBC DataSource and AWS SDK for Java v1 and v2
 
 ## Version 2.21.0 Release Notes
-* Added 3 classes for Yodlee Java SDK, Smack SMMP client, and DataStax Java driver for Apache Cassandra®    
+* Added 10 classes for Yodlee Java SDK (2), Smack SMMP client (4), and DataStax Java driver for Apache Cassandra® (4) 
