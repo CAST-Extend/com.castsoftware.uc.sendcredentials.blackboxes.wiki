@@ -138,6 +138,7 @@ Please note that sendCredential methods are usually named: `setUser`, `setUserna
 | Apache Mina SSHD | org.apache.sshd.client.SshClient - 1 app on AppFinder                           | not yet defined|
 | Apache Derby     | org.apache.derby.jdbc.EmbeddedDataSource; EmbeddedSimpleDataSource              | not yet defined|
 | SQLite JDBC      | org.sqlite.SQLiteDataSource                                                     | not yet defined|
+| ADO.NET provider for SQLite  | System.Data.SQLite.SQLiteConnection                                 | not yet defined|
 | JSCAPE FTPS      | com.jscape.inet.sftp.Sftp.SshParameters (p2 and p3)                             | not yet defined|
 | Twilio SendGrid  | TwilioEmailClient                                                               | not yet defined|
 | Azure SDK for .NET | Microsoft.Rest.BasicAuthenticationCredentials                                 | not yet defined|
