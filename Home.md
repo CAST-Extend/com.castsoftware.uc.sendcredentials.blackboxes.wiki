@@ -324,3 +324,6 @@ and same message for sendcredentials.blackbox3.xml and next files. This issue wa
 
 ## Version 2.21.0 Release Notes
 * Added 10 classes for Yodlee Java SDK (2), Smack SMMP client (4), and DataStax Java driver for Apache Cassandra® (4) 
+
+## Version 2.22.0 Release Notes
+* Added +ctor for AS400JDBCDataSource( introduced in 2.19.0)   
