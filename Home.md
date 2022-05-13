@@ -90,6 +90,7 @@ Please note that sendCredential methods are usually named: `setUser`, `setUserna
 | IBM Data Server Driver for JDBC and SQLJ extensions to JDBC | com.ibm.db2.jdbc.app.DB2ConnectionPool | not yet |
 | IBM Data Server Driver for JDBC and SQLJ extensions to JDBC | com.ibm.db2.jdbc.app.DB2GenericDataSource | not yet |
 | IBM i Access Client Solutions | com.ibm.as400.access.AS400JDBCDataSource | not yet |
+| IBM i Access Client Solutions | com.ibm.as400.access.AS400 + SecureAS400  | not yet |
 | Renci.SshNet                  | Renci.SshNet.SshClient                   | not yet |
 | iBatis v1,X, v2.x             | com.ibatis.common.jdbc.SimpleDataSource  | not yet |
 | javax.sql                     | javax.sql.ConnectionPoolDataSource + javax.sql.XADataSource | not yet |
@@ -327,3 +328,6 @@ and same message for sendcredentials.blackbox3.xml and next files. This issue wa
 
 ## Version 2.22.0 Release Notes
 * Added +ctor for AS400JDBCDataSource( introduced in 2.19.0)   
+
+## Version 2.23.0 Release Notes
+* Added 6 methods for AS400 and SecureAS400 (2 new classes from IBM i Access Client Solutions - IBM® Toolbox for Java™)   
