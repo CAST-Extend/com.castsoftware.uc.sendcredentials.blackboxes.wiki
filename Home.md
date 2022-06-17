@@ -101,6 +101,8 @@ Please note that sendCredential methods are usually named: `setUser`, `setUserna
 | Yodlee Java SDK               | com.yodlee.soap.ext.login.CobrandPasswordCredentials, PasswordCredentials  | not yet |
 | Smack SMMP client             | org.jivesoftware.smack.XMPPConnection + 3 other classes  | not yet |
 | DataStax Java driver for Apache Cassandra®| com.datastax.oss.driver.api.core.session.SessionBuilder  | not yet |
+| PGJDBC-NG Jdbc driver         | com.impossibl.postgres.jdbc.AbstractDataSource + 2 other classes  | not yet |
+
 
 **Upside** (not yet implemented)
 
@@ -330,4 +332,7 @@ and same message for sendcredentials.blackbox3.xml and next files. This issue wa
 * Added +ctor for AS400JDBCDataSource( introduced in 2.19.0)   
 
 ## Version 2.23.0 Release Notes
-* Added 6 methods for AS400 and SecureAS400 (2 new classes from IBM i Access Client Solutions - IBM® Toolbox for Java™)   
+* Added 6 methods for AS400 and SecureAS400 (2 new classes from IBM i Access Client Solutions - IBM® Toolbox for Java™)  
+
+## Version 2.243.0 Release Notes
+* Added 5 methods for PGJDBC-NG (3 classes, package com.impossibl.postgres.jdbc and below   
