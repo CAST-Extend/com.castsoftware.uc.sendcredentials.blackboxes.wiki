@@ -334,5 +334,5 @@ and same message for sendcredentials.blackbox3.xml and next files. This issue wa
 ## Version 2.23.0 Release Notes
 * Added 6 methods for AS400 and SecureAS400 (2 new classes from IBM i Access Client Solutions - IBM® Toolbox for Java™)  
 
-## Version 2.243.0 Release Notes
-* Added 5 methods for PGJDBC-NG (3 classes, package com.impossibl.postgres.jdbc and below   
+## Version 2.24.0 Release Notes
+* Added 5 methods for PGJDBC-NG (3 classes, package com.impossibl.postgres.jdbc and below  )
