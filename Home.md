@@ -102,7 +102,8 @@ Please note that sendCredential methods are usually named: `setUser`, `setUserna
 | Smack SMMP client             | org.jivesoftware.smack.XMPPConnection + 3 other classes  | not yet |
 | DataStax Java driver for Apache Cassandra®| com.datastax.oss.driver.api.core.session.SessionBuilder  | not yet |
 | PGJDBC-NG Jdbc driver         | com.impossibl.postgres.jdbc.AbstractDataSource + 2 other classes  | not yet |
-
+| JDBC                          | javax.sql.RowSet + 7 other interfaces| not yet |
+| Oracle JDBC driver            | oracle.jdbc.rowset.OracleCachedRowSet + 4 other classes| not yet |
 
 **Upside** (not yet implemented)
 
@@ -336,3 +337,7 @@ and same message for sendcredentials.blackbox3.xml and next files. This issue wa
 
 ## Version 2.24.0 Release Notes
 * Added 5 methods for PGJDBC-NG (3 classes, package com.impossibl.postgres.jdbc and below  )
+
+## Version 2.25.0 Release Notes
+* Added 16 methods of 8 interfaces for JDBC RowSet interface  
+* Added 10 methods of 5 classes for Oracle JDBC RowSet classes
