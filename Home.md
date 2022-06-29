@@ -158,6 +158,8 @@ Please note that sendCredential methods are usually named: `setUser`, `setUserna
 | Jcabi-ssh        |  com.jcabi.ssh.SSH                                                              | not yet defined|
 | Jcraft Sftp      |  com.jcraft.jsch.ChannelSftp                                                    | not yet defined|
 | DBPool           |  snaq.db.DBPoolDataSource                                                       | not yet defined|
+| Vert.x™ Sqlclient |  io.vertx.sqlclient.SqlConnectOptions + classes                                | not yet defined|
+
 
 
 and more to come as soon as reported by observation in the field and systematic researches
