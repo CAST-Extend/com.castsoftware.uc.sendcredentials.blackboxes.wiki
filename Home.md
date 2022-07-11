@@ -85,22 +85,22 @@ Please note that sendCredential methods are usually named: `setUser`, `setUserna
 | edtFTPj                  | com.enterprisedt.net.ftp.FileTransferClient, FileTransferClientInterface | 8.3.38  |  
 | .Net WCF                 | System.ServiceModel.Security.UserNamePasswordClientCredential  | 8.3.38  |  
 | Paypal Java SDK          | com.paypal.core.credential.CertificateCredential + siblings    | 8.3.38  |
-| Crystal Decisions        | CrystalDecisions.CrystalReports.Engine.ReportDocument          | not yet |
-| SQLServer SDK            | Microsoft.SqlServer.ReportingServices2010                      | not yet |
-| IBM Data Server Driver for JDBC and SQLJ extensions to JDBC | com.ibm.db2.jdbc.app.DB2ConnectionPool | not yet |
-| IBM Data Server Driver for JDBC and SQLJ extensions to JDBC | com.ibm.db2.jdbc.app.DB2GenericDataSource | not yet |
-| IBM i Access Client Solutions | com.ibm.as400.access.AS400JDBCDataSource | not yet |
-| IBM i Access Client Solutions | com.ibm.as400.access.AS400 + SecureAS400  | not yet |
-| Renci.SshNet                  | Renci.SshNet.SshClient                   | not yet |
-| iBatis v1,X, v2.x             | com.ibatis.common.jdbc.SimpleDataSource  | not yet |
-| javax.sql                     | javax.sql.ConnectionPoolDataSource + javax.sql.XADataSource | not yet |
-| JBoss Security                | org.jboss.security.SecurityAssociation    | not yet |
-| DME - DIRECT MESSAGING ENGINE | com.att.aft.dme2.api.DME2Client           | not yet |
-| H2 JDBC DataSource            | org.h2.jdbcx.JdbcDataSource               | not yet |
-| AWS SDK for Java v1 and v2    | com.amazonaws.auth.BasicAWSCredentials software.amazon.awssdk.auth.credentials.AwsBasicCredentials| not yet |
-| Yodlee Java SDK               | com.yodlee.soap.ext.login.CobrandPasswordCredentials, PasswordCredentials  | not yet |
-| Smack SMMP client             | org.jivesoftware.smack.XMPPConnection + 3 other classes  | not yet |
-| DataStax Java driver for Apache Cassandra®| com.datastax.oss.driver.api.core.session.SessionBuilder  | not yet |
+| Crystal Decisions        | CrystalDecisions.CrystalReports.Engine.ReportDocument          | SecAna 1.0.1-funcrel |
+| SQLServer SDK            | Microsoft.SqlServer.ReportingServices2010                      | SecAna 1.0.1-funcrel |
+| IBM Data Server Driver for JDBC and SQLJ extensions to JDBC | com.ibm.db2.jdbc.app.DB2ConnectionPool | SecAna 1.0.1-funcrel |
+| IBM Data Server Driver for JDBC and SQLJ extensions to JDBC | com.ibm.db2.jdbc.app.DB2GenericDataSource | SecAna 1.0.1-funcrel |
+| IBM i Access Client Solutions | com.ibm.as400.access.AS400JDBCDataSource | SecAna 1.0.1-funcrel |
+| IBM i Access Client Solutions | com.ibm.as400.access.AS400 + SecureAS400  | SecAna 1.0.1-funcrel |
+| Renci.SshNet                  | Renci.SshNet.SshClient                   | SecAna 1.0.1-funcrel |
+| iBatis v1,X, v2.x             | com.ibatis.common.jdbc.SimpleDataSource  | SecAna 1.0.1-funcrel |
+| javax.sql                     | javax.sql.ConnectionPoolDataSource + javax.sql.XADataSource | SecAna 1.0.1-funcrel |
+| JBoss Security                | org.jboss.security.SecurityAssociation    | SecAna 1.0.1-funcrel |
+| DME - DIRECT MESSAGING ENGINE | com.att.aft.dme2.api.DME2Client           | SecAna 1.0.1-funcrel |
+| H2 JDBC DataSource            | org.h2.jdbcx.JdbcDataSource               | SecAna 1.0.1-funcrel |
+| AWS SDK for Java v1 and v2    | com.amazonaws.auth.BasicAWSCredentials software.amazon.awssdk.auth.credentials.AwsBasicCredentials| SecAna 1.0.1-funcrel |
+| Yodlee Java SDK               | com.yodlee.soap.ext.login.CobrandPasswordCredentials, PasswordCredentials  | SecAna 1.0.1-funcrel |
+| Smack SMMP client             | org.jivesoftware.smack.XMPPConnection + 3 other classes  | SecAna 1.0.1-funcrel |
+| DataStax Java driver for Apache Cassandra®| com.datastax.oss.driver.api.core.session.SessionBuilder  | SecAna 1.0.1-funcrel |
 | PGJDBC-NG Jdbc driver         | com.impossibl.postgres.jdbc.AbstractDataSource + 2 other classes  | not yet |
 | JDBC                          | javax.sql.RowSet + 7 other interfaces| not yet |
 | Oracle JDBC driver            | oracle.jdbc.rowset.OracleCachedRowSet + 4 other classes| not yet |
