@@ -161,6 +161,19 @@ Please note that sendCredential methods are usually named: `setUser`, `setUserna
 | Vert.x™ Sqlclient |  io.vertx.sqlclient.SqlConnectOptions + classes                                | not yet defined|
 | XQuery           |  [xqj-api-1.0]javax.xml.xquery.XQDataSource + [OXQDataSource](https://docs.oracle.com/database/121/JAXML/oracle/xml/xquery/OXQDataSource.html), [OXQDDataSource](https://docs.oracle.com/database/121/JAXML/oracle/xml/xquery/xqjdb/OXQDDataSource.html)                         | not yet defined|
 | BEA WLS          | weblogic.jdbc.extensions.WLDataSource                                                       | not yet defined|
+| ADO.NET          | System.Data.Common.DbConnectionStringBuilder                                                | not yet defined|
+| ADO.NET          | System.Data.SqlClient.SqlConnectionStringBuilder                                            | not yet defined|
+| ADO.NET          | System.Data.OleDb.OleDbConnectionStringBuilder                                              | not yet defined|
+| ADO.NET          | System.Data.Odbc.OdbcConnectionStringBuilder                                                | not yet defined|
+| ADO.NET          | System.Data.OracleClient.OracleConnectionStringBuilder                                      | not yet defined|
+| ADO.NET          | System.Data.EntityClient.EntityConnectionStringBuilder                                      | not yet defined|
+| ADO.NET Core     | Microsoft.Data.Common.DbConnectionStringBuilder                                             | not yet defined|
+| ADO.NET Core     | Microsoft.Data.SqlClient.SqlConnectionStringBuilder                                         | not yet defined|
+| ADO.NET Core     | Microsoft.Data.OleDb.OleDbConnectionStringBuilder                                           | not yet defined|
+| ADO.NET Core     | Microsoft.Data.Odbc.OdbcConnectionStringBuilder                                             | not yet defined|
+| ADO.NET Core     | Microsoft.Data.OracleClient.OracleConnectionStringBuilder                                   | not yet defined|
+| ADO.NET Core     | Microsoft.Data.EntityClient.EntityConnectionStringBuilder                                   | not yet defined|
+
 
 and more to come as soon as reported by observation in the field and systematic researches
 
