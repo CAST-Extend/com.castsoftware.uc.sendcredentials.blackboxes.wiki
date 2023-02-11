@@ -102,9 +102,13 @@ Please note that sendCredential methods are usually named: `setUser`, `setUserna
 | Smack SMMP client             | org.jivesoftware.smack.XMPPConnection + 3 other classes  | SecAna 1.0.1-funcrel |
 | DataStax Java driver for Apache Cassandra®| com.datastax.oss.driver.api.core.session.SessionBuilder  | SecAna 1.0.1-funcrel |
 | PGJDBC-NG Jdbc driver         | com.impossibl.postgres.jdbc.AbstractDataSource + 2 other classes  | not yet |
-| JDBC                          | javax.sql.RowSet + 7 other interfaces| not yet |
+| JDBC                          | javax.sql.RowSet + 7 other interfaces                  | not yet |
 | Oracle JDBC driver            | oracle.jdbc.rowset.OracleCachedRowSet + 4 other classes| not yet |
 | DBPool                        |  snaq.db.DBPoolDataSource                              | not yet |
+| IntelliSMS                    |  IntelliSoftware.IntelliSMS                            | not yet |
+| MailKit                       | MailKit.Net.Smtp.SmtpClient                            | not yet |
+| MailKit                       | MailKit.Net.Pop3.Pop3Client                            | not yet |
+| MailKit                       | MailKit.Net.Imap.ImapClient                            | not yet |
 
 **Upside** (not yet implemented)
 
@@ -130,9 +134,6 @@ Please note that sendCredential methods are usually named: `setUser`, `setUserna
 | .NET SQL Server data provider| System.Data.SqlClient.SqlCredential                                 | not yet defined|
 | .NET Utilities for InstallUtil| System.ServiceProcess.ServiceProcessInstaller                      | not yet defined|
 | .NET SMTP Client API          | System.Net.Mail.SmtpClient                                         | not yet defined|
-| MailKit                       | MailKit.Net.Smtp.SmtpClient                                        | not yet defined|
-| MailKit                       | MailKit.Net.Pop3.Pop3Client                                        | not yet defined|
-| MailKit                       | MailKit.Net.Imap.ImapClient                                        | not yet defined|
 | System.Web.Services  | System.Web.Services.Protocols.WebClientProtocol.set_Credentials([System]System.Net.ICredentials)     | not yet defined|
 | System   | System.Net.HttpWebRequest.set_Credentials([System]System.Net.ICredentials)              | not yet defined|
 | Spring Security| org.springframework.security.authentication.UsernamePasswordAuthenticationToken   | not yet defined|
@@ -359,3 +360,7 @@ and same message for sendcredentials.blackbox3.xml and next files. This issue wa
 
 ## Version 2.26.0 Release Notes
 * Added 2 methods of snaq.db.ConnectionPool for DBPool
+* Added 2 methods of IntelliSoftware.IntelliSMS
+* Added X methods of MailKit (3 classes)
+
+## Version 2.27.0 Release Notes
