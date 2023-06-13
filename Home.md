@@ -108,17 +108,23 @@ Please note that sendCredential methods are usually named: `setUser`, `setUserna
 | IntelliSMS                    | IntelliSoftware.IntelliSMS                             | not yet |
 | MailKit                       | MailKit.IMailService + MailKit.MailService             | not yet |
 | Spring Boot                   | org.springframework.boot.jdbc.DataSourceBuilder        | not yet |
+| Axis_JAXRPC                   | org.apache.axis.client.Call + Stub + MessageContext    | not yet |
+| Alibaba Druid                 | com.alibaba.druid.pool.DruidDataSource + DruidAbstractDataSource  | not yet |
+| Vibur DBCP                    | org.vibur.dbcp.ViburDBCPDataSource + ViburDataSource   | not yet |
+| Oracle Universal Connection Pool for JDBC| oracle.ucp.jdbc.PoolDataSource              | not yet |   
+| Oracle Universal Connection Pool for JDBC| oracle.ucp.jdbc.PoolDataSourceImpl          | not yet |  
+| MySQL Connector/J API JDBC    | com.mysql.cj.jdbc.MysqlDataSource                      | not yet |    
+| MySQL Connector/J APIDBCP     | ccom.mysql.cj.jdbc.MysqlConnectionPoolDataSource       | not yet |   
+| Mariadb MySQLDataSource       | org.mariadb.jdbc.MySQLDataSource                       | not yet |
+| IBM Informix JDBC             | com.informix.jdbcx.IfxConnectionPoolDataSource & IfxCoreDataSource    | not yet |
+| NCR Teradata JDBC             | com.ncr.teradata.TeraDataSource & ConnectionPoolDataSource            | not yet |
+| Weblogic WLDataSource         | weblogic.jdbc.extensions.WLDataSource                  | not yet |
+| OpenPop                       | OpenPop.Pop3.Pop3Client                                | not yet |
 
 **Upside** (not yet implemented)
 
 | Library name             | class package name                        | status                  |
-| -------------------------|:----------------------------------------- |:----------------------- |
-| Alibaba Druid            | com.alibaba.druid.pool.DruidDataSource             | not yet defined|         
-| Vibur                    | org.vibur.dbcp.ViburDBCPDataSource                 | not yet defined|        
-| Oracle Universal Connection Pool for JDBC| oracle.ucp.jdbc.PoolDataSource     | not yet defined|   
-| Oracle Universal Connection Pool for JDBC| oracle.ucp.jdbc.PoolDataSourceImpl | not yet defined|  
-| MySQL Connector/J API JDBC| com.mysql.cj.jdbc.MysqlDataSource                  | not yet defined|    
-| MySQL Connector/J APIDBCP | ccom.mysql.cj.jdbc.MysqlConnectionPoolDataSource   | not yet defined|   
+| -------------------------|:----------------------------------------- |:----------------------- |    
 | Spring Security oAuth2   | org.springframework.security.oauth2.client.token.grant.password.ResourceOwnerPasswordResourceDetails | not yet defined|
 | Spring Security oAuth2   | org.springframework.security.oauth2.client.resource.BaseOAuth2ProtectedResourceDetails | not yet defined|
 | Java Security            | javax.security.auth.callback.Callback , PasswordCallback and others | not yet defined|    
@@ -151,8 +157,6 @@ Please note that sendCredential methods are usually named: `setUser`, `setUserna
 | List of JDBC drivers | See http://www.java2s.com/Tutorial/Java/0340__Database/AListofJDBCDriversconnectionstringdrivername.htm | not yet defined|
 | List of JDBC vendors | See https://www.oracle.com/java/technologies/industry-support.html          | not yet defined|
 | BEA Jolt          | bea.jolt.pool.UserInfo                                                         | not yet defined|
-| IBM Informix JDBC | com.informix.jdbcx.IfxConnectionPoolDataSource & IfxCoreDataSource             | not yet defined|
-| NCR Teradata JDBC | com.ncr.teradata.TeraDataSource & ConnectionPoolDataSource                     | not yet defined|
 | TIBCO JMS         | com.tibco.tibjms.TibjmsConnectionFactory, TibjmsQueueConnectionFactory & TibjmsTopicConnectionFactory | not yet defined|
 | Jetty             | org.mortbay.jetty.security.SslSocketConnector , Password, ...                  | not yet defined|
 | Apache Commons Email | org.apache.commons.mail.MultiPartEmail, HtmlEmail, ImageHtmlEmail           | not yet defined|
@@ -362,8 +366,12 @@ and same message for sendcredentials.blackbox3.xml and next files. This issue wa
 * Added 2 methods of IntelliSoftware.IntelliSMS
 * Added 4 methods of MailKit (2 classes)
 
-## Version 2.27.0 Release Notes (WIP)
+## Version 2.27.0 Release Notes
 * Added 2 methods of org.springframework.boot.jdbc.DataSourceBuilder
-* more to come (WIP)
+* Added 6 methods of Axis_JAXRPC
+* Added 2 methods of org.springframework.integration.ftp.session.DefaultFtpSessionFactory
+* Added 43 methods of 15 misc. DataSource classes : from com.alibaba.druid.pool.DruidDataSource to weblogic.jdbc.extensions.WLDataSource
+* Added 2 methods of OpenPop.Pop3.Pop3Client   
 
 ## Version 2.28.0 Release Notes
+ for future version   
