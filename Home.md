@@ -120,6 +120,8 @@ Please note that sendCredential methods are usually named: `setUser`, `setUserna
 | NCR Teradata JDBC             | com.ncr.teradata.TeraDataSource & ConnectionPoolDataSource            | not yet |
 | Weblogic WLDataSource         | weblogic.jdbc.extensions.WLDataSource                  | not yet |
 | OpenPop                       | OpenPop.Pop3.Pop3Client                                | not yet |
+| Spring Integration            | org.springframework.integration.ftp.session.DefaultFtpSessionFactory  | not yet |
+
 
 **Upside** (not yet implemented)
 
@@ -374,4 +376,4 @@ and same message for sendcredentials.blackbox3.xml and next files. This issue wa
 * Added 2 methods of OpenPop.Pop3.Pop3Client   
 
 ## Version 2.28.0 Release Notes
- for future version   
+* Added 6 methods of org.springframework.integration.* additional classes   
