@@ -179,7 +179,8 @@ Please note that sendCredential methods are usually named: `setUser`, `setUserna
 | ADO.NET Core     | Microsoft.Data.Odbc.OdbcConnectionStringBuilder                                             | not yet defined|
 | ADO.NET Core     | Microsoft.Data.OracleClient.OracleConnectionStringBuilder                                   | not yet defined|
 | ADO.NET Core     | Microsoft.Data.EntityClient.EntityConnectionStringBuilder                                   | not yet defined|
-
+| JMS              | javax.jms.ConnectionFactory x 3 methods + 4 Subinterfaces                                   | not yet defined|
+| Jakarta Messaging API | jakarta.jms.ConnectionFactory x 3 methods + 4 Subinterfaces                            | not yet defined|
 
 and more to come as soon as reported by observation in the field and systematic researches
 
