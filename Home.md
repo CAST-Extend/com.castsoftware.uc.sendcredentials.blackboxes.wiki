@@ -185,7 +185,8 @@ Please note that sendCredential methods are usually named: `setUser`, `setUserna
 | MS SQL Server JDBC    | com.microsoft.sqlserver.jdbc.SQLServerDataSource                            | not yet defined|
 | ArangoDB Java driver  | com.arangodb.ArangoDB.Builder                                               | not yet defined|
 | Pointbase Java driver  | com.pointbase.net.netJDBCDriver.getConnection()                               | not yet defined|
-
+| JFreeChart JDBC | org.jfree.data.jdbc.JDBCXYDataset.+ctor JDBCPieDataset.+ctor JDBCCategoryDataset.+ctor | not yet defined|
+| VertX PgClient  | io.vertx.pgclient.PgConnectOptions                              | not yet defined|
 
 
 and more to come as soon as reported by observation in the field and systematic researches
