@@ -191,7 +191,7 @@ Please note that sendCredential methods are usually named: `setUser`, `setUserna
 | JDBC-ODBC Bridge             | sun.jdbc.odbc.ee.DataSource , sun.jdbc.odbc.ee.ConnectionPoolDataSource      | not yet defined|
 | UCanAccess for MS-Access     | net.ucanaccess.jdbc.UcanaccessDataSource                                     | not yet defined|
 | Magnitude Simba Connectivity     | com.simba.googlebigquery.jdbc.DataSource + com.simba. .jdbcNN.DataSource | not yet defined|
-
+| LibreOffice / OpenOffice SDBC API | com.sun.star.sdbc.XDataSource.getConnection(user, password)             | not yet defined|
 
 
 
