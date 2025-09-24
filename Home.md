@@ -190,6 +190,8 @@ Please note that sendCredential methods are usually named: `setUser`, `setUserna
 | Open Message Queue (JMS RI)  | com.sun.messaging.AdminConnectionFactory                                  | not yet defined|
 | JDBC-ODBC Bridge             | sun.jdbc.odbc.ee.DataSource , sun.jdbc.odbc.ee.ConnectionPoolDataSource      | not yet defined|
 | UCanAccess for MS-Access     | net.ucanaccess.jdbc.UcanaccessDataSource                                     | not yet defined|
+| Magnitude Simba Connectivity     | com.simba.googlebigquery.jdbc.DataSource + com.simba. .jdbcNN.DataSource | not yet defined|
+
 
 
 
