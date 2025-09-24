@@ -188,6 +188,10 @@ Please note that sendCredential methods are usually named: `setUser`, `setUserna
 | JFreeChart JDBC | org.jfree.data.jdbc.JDBCXYDataset.+ctor JDBCPieDataset.+ctor JDBCCategoryDataset.+ctor | not yet defined|
 | VertX PgClient  | io.vertx.pgclient.PgConnectOptions                                                     | not yet defined|
 | Open Message Queue (JMS RI)  | com.sun.messaging.AdminConnectionFactory                                  | not yet defined|
+| JDBC-ODBC Bridge             | sun.jdbc.odbc.ee.DataSource , sun.jdbc.odbc.ee.ConnectionPoolDataSource      | not yet defined|
+| UCanAccess for MS-Access     | net.ucanaccess.jdbc.UcanaccessDataSource                                     | not yet defined|
+
+
 
 
 and more to come as soon as reported by observation in the field and systematic researches
