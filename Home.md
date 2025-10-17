@@ -193,7 +193,7 @@ Please note that sendCredential methods are usually named: `setUser`, `setUserna
 | Magnitude Simba Connectivity     | com.simba.googlebigquery.jdbc.DataSource + com.simba. .jdbcNN.DataSource | not yet defined|
 | LibreOffice / OpenOffice SDBC API | com.sun.star.sdbc.XDataSource.getConnection(user, password)             | not yet defined|
 | FedEx SOAP APIs | (com.fedex.rate.stub.WebAuthenticationCredential( password)             | not yet defined|
-
+| P6spy (JDBC proxy driver, for tracing)  | com.p6spy.engine.spy.P6DataSource + PooledConnection getPooledConnection(String user, String password) + XAConnection getXAConnection(String user, String password)              | not yet defined|
 
 
 
